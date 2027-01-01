@@ -28,7 +28,7 @@ if (command === 'pack') {
     const path = 'build/' + archive.name
     mkdirSync('build', { recursive: true })
     if (!existsSync(path) || hash(path) !== archive.sha256) {
-      execFileSync('curl', ['-fL', '--retry', '5', '-C', '-', '-o', path + '.part', url + archive.name], { stdio: 'inherit' })
+      execFileSync('curl', ['-fL', '--progress-bar', '--retry', '5', '-C', '-', '-o', path + '.part', url + archive.name], { stdio: 'inherit' })
       if (hash(path + '.part') !== archive.sha256) throw Error('The archive is damaged: delete ' + path + '.part and try again')
       renameSync(path + '.part', path)
     }
