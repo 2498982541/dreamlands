@@ -1,0 +1,42 @@
+# Builds the whole game from this repository alone, on a machine that has never seen it.
+# Actions → build → Run workflow. With a release tag the zip is added to that release.
+name: build
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Tag of a release to add the zip to (empty = keep it as an artifact for a week)
+        default: ''
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make room
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /
+      - run: tools/setup.sh
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm browser
+      - run: pnpm masters
+      - run: pnpm bake
+      - run: pnpm check
+      - run: pnpm package
+      - run: (cd dist/windows && zip -qr ../dreamlands-windows-x64.zip .) && ls -l dist/*.zip
+      - if: inputs.release != ''
+        run: gh release upload "${{ inputs.release }}" dist/dreamlands-windows-x64.zip --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: inputs.release == ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: dreamlands-windows-x64
+          path: dist/windows
+          retention-days: 7

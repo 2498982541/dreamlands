@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#111}canvas{display:block}</style><canvas id="c"></canvas>
+<script type="module">
+const canvas = document.getElementById('c')
+canvas.width = innerWidth; canvas.height = innerHeight
+const gl = canvas.getContext('webgl2', { antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' })
+const info = gl.getExtension('WEBGL_debug_renderer_info')
+const wanted = ['EXT_clip_control', 'EXT_color_buffer_float', 'WEBGL_multi_draw', 'EXT_disjoint_timer_query_webgl2', 'EXT_texture_filter_anisotropic', 'OES_texture_float_linear']
+const shader = (type, text) => { const s = gl.createShader(type); gl.shaderSource(s, text); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s }
+const program = gl.createProgram()
+gl.attachShader(program, shader(gl.VERTEX_SHADER, `#version 300 es
+void main(){ gl_Position = vec4(vec2(gl_VertexID==1?3.:-1., gl_VertexID==2?3.:-1.),0.,1.); }`))
+gl.attachShader(program, shader(gl.FRAGMENT_SHADER, `#version 300 es
+precision highp float; uniform float time; uniform vec2 size; out vec4 frag;
+void main(){ vec2 p=(gl_FragCoord.xy*2.-size)/size.y; float a=0.; vec2 z=p;
+ for(int i=0;i<160;i++){ z=abs(z)/dot(z,z)-vec2(.72+.05*sin(time),.45); a+=exp(-6.*abs(length(z)-1.)); }
+ float cut=step(.5,fract(a*.12)); frag=vec4(mix(vec3(.02,.03,.03),vec3(.55,.85,.35),cut*smoothstep(1.8,.1,length(p))),1.); }`))
+gl.linkProgram(program); gl.useProgram(program)
+const draw = t => { gl.viewport(0, 0, canvas.width, canvas.height); gl.uniform1f(gl.getUniformLocation(program, 'time'), t); gl.uniform2f(gl.getUniformLocation(program, 'size'), canvas.width, canvas.height); gl.drawArrays(gl.TRIANGLES, 0, 3) }
+window.report = () => ({ renderer: info && gl.getParameter(info.UNMASKED_RENDERER_WEBGL), userAgent: navigator.userAgent, size: [canvas.width, canvas.height],
+  maxTexture: gl.getParameter(gl.MAX_TEXTURE_SIZE), maxSamples: gl.getParameter(gl.MAX_SAMPLES), missing: wanted.filter(e => !gl.getExtension(e)), secure: isSecureContext, isolated: crossOriginIsolated, cores: navigator.hardwareConcurrency, webgpu: !!navigator.gpu, error: gl.getError() })
+window.draw = draw
+window.measure = async seconds => { const at = []; const end = performance.now() + seconds * 1000
+  await new Promise(done => { const loop = now => { at.push(now); draw(now / 1000); now < end ? requestAnimationFrame(loop) : done() }; requestAnimationFrame(loop) })
+  const gaps = at.slice(1).map((t, i) => t - at[i]).sort((a, b) => a - b); return { frames: gaps.length, median: gaps[gaps.length >> 1], worst: gaps.at(-1) } }
+window.compute = async millions => { const n = navigator.hardwareConcurrency, shared = new Int32Array(new SharedArrayBuffer(4 * n)), began = performance.now()
+  const url = URL.createObjectURL(new Blob(['onmessage = ({ data: [a, i, m] }) => { let x = i + 1; for (let k = 0; k < m * 1e6; k++) x = Math.imul(x, 1103515245) + 12345 | 0; Atomics.store(a, i, x || 1); postMessage(0) }'], { type: 'text/javascript' }))
+  await Promise.all(Array.from({ length: n }, (_, i) => new Promise((done, fail) => { const w = new Worker(url); w.onmessage = () => { w.terminate(); done() }; w.onerror = fail; w.postMessage([shared, i, millions]) })))
+  return { cores: n, finished: shared.filter(Boolean).length, ms: performance.now() - began } }
+window.binary = bytes => { const a = new Uint8Array(bytes); for (let i = 0; i < bytes; i++) a[i] = i * 7; return a }
+window.outside = () => fetch('https://example.com/').then(() => 'reached', () => 'blocked')
+draw(0); window.__READY__ = true
+</script>

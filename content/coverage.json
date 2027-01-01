@@ -1,0 +1,291 @@
+{
+ "scenes": {
+  "1": [
+   "cavern-phantasms"
+  ],
+  "2": [
+   "wood-tunnels",
+   "wood-iron-ring"
+  ],
+  "3": [
+   "ulthar-streets",
+   "ulthar-dusk",
+   "skai-road",
+   "skai-plain"
+  ],
+  "4": [
+   "hatheg-kla-mists",
+   "hatheg-kla-cloudships"
+  ],
+  "5": [
+   "dylath-basalt",
+   "dylath-galley"
+  ],
+  "6": [
+   "sunken-temple",
+   "sunken-streets"
+  ],
+  "7": [
+   "baharna-lights",
+   "yath-ruins-morning",
+   "ngranek-face"
+  ],
+  "8": [
+   "thok-peaks",
+   "pnath-bones",
+   "gug-towers"
+  ],
+  "9": [
+   "oukranos-haze",
+   "kiran-temple",
+   "thran-walls",
+   "kled-ivory",
+   "hlanith-gables"
+  ],
+  "10": [
+   "celephais-arrival",
+   "celephais-gate",
+   "celephais-aran",
+   "kuranes-england"
+  ],
+  "11": [
+   "sea-meets-sky",
+   "serannian-noon"
+  ],
+  "12": [
+   "ilek-vad-glass"
+  ],
+  "13": [
+   "zar-terraces",
+   "thalarion-spires",
+   "sonanyl-arch",
+   "xura-wind"
+  ],
+  "14": [
+   "pillars-mist",
+   "worlds-edge",
+   "aether-leap"
+  ],
+  "15": [
+   "moon-fungi-huts",
+   "moon-towers",
+   "moon-earthrise"
+  ],
+  "16": [
+   "mnar-still-lake",
+   "ib-grey-city",
+   "sarnath-gardens"
+  ],
+  "17": [
+   "olathoe-first-sight",
+   "olathoe-pole-star",
+   "banof-red-moon"
+  ],
+  "18": [
+   "inganok-onyx",
+   "inganok-bell",
+   "inganok-garden"
+  ],
+  "19": [
+   "giants-quarry",
+   "sentinels-revealed",
+   "sentinels-walking"
+  ],
+  "20": [
+   "leng-fires",
+   "leng-monastery",
+   "monastery-frescoes"
+  ],
+  "21": [
+   "sarkomand-avenue",
+   "sarkomand-lions",
+   "nameless-rock-ledges"
+  ],
+  "22": [
+   "eternal-night",
+   "kadath-mountain",
+   "kadath-castle",
+   "kadath-empty-hall",
+   "kadath-herald",
+   "kadath-arch-dreamer",
+   "kadath-farewell"
+  ],
+  "23": [
+   "sunset-city",
+   "bronze-gate-valley"
+  ]
+ },
+ "regions": {
+  "celephais": [
+   "celephais-arrival",
+   "celephais-gate",
+   "celephais-aran"
+  ],
+  "giant-quarry": [
+   "giants-quarry"
+  ],
+  "sentinels": [
+   "sentinels-revealed",
+   "sentinels-walking"
+  ],
+  "cavern-flame": [
+   "cavern-phantasms"
+  ],
+  "enchanted-wood": [
+   "wood-tunnels",
+   "wood-iron-ring"
+  ],
+  "ulthar": [
+   "ulthar-streets",
+   "ulthar-dusk",
+   "skai-road"
+  ],
+  "nir": [
+   "skai-plain"
+  ],
+  "mt-thurai": [
+   "thurai-tears"
+  ],
+  "hatheg-kla": [
+   "hatheg-kla-mists",
+   "hatheg-kla-cloudships"
+  ],
+  "dylath-leen": [
+   "dylath-basalt",
+   "dylath-galley"
+  ],
+  "sunken-city": [
+   "sunken-temple",
+   "sunken-streets"
+  ],
+  "baharna": [
+   "baharna-lights"
+  ],
+  "yath-ruins": [
+   "yath-ruins-morning"
+  ],
+  "ngranek": [
+   "ngranek-face"
+  ],
+  "thok": [
+   "thok-peaks"
+  ],
+  "pnath": [
+   "pnath-bones"
+  ],
+  "gug-city": [
+   "gug-towers"
+  ],
+  "oukranos": [
+   "oukranos-haze"
+  ],
+  "kiran": [
+   "kiran-temple"
+  ],
+  "thran": [
+   "thran-walls"
+  ],
+  "kled": [
+   "kled-ivory"
+  ],
+  "hlanith": [
+   "hlanith-gables"
+  ],
+  "tanarian-hills": [
+   "kuranes-england"
+  ],
+  "serannian": [
+   "serannian-noon"
+  ],
+  "zar": [
+   "zar-terraces"
+  ],
+  "thalarion": [
+   "thalarion-spires"
+  ],
+  "sona-nyl": [
+   "sonanyl-arch"
+  ],
+  "basalt-pillars": [
+   "pillars-mist",
+   "worlds-edge"
+  ],
+  "outer-void": [
+   "aether-leap"
+  ],
+  "moon-fungi": [
+   "moon-fungi-huts",
+   "moon-earthrise"
+  ],
+  "moon-city": [
+   "moon-towers"
+  ],
+  "akurion": [
+   "mnar-still-lake"
+  ],
+  "ib": [
+   "ib-grey-city"
+  ],
+  "sarnath": [
+   "sarnath-gardens"
+  ],
+  "olathoe": [
+   "olathoe-first-sight",
+   "olathoe-pole-star"
+  ],
+  "banof": [
+   "banof-red-moon"
+  ],
+  "inganok": [
+   "inganok-onyx",
+   "inganok-bell",
+   "inganok-garden"
+  ],
+  "leng": [
+   "leng-fires"
+  ],
+  "monastery": [
+   "leng-monastery",
+   "monastery-frescoes"
+  ],
+  "sarkomand": [
+   "sarkomand-avenue",
+   "sarkomand-lions"
+  ],
+  "nameless-rock": [
+   "nameless-rock-ledges"
+  ],
+  "kadath": [
+   "kadath-mountain",
+   "kadath-castle",
+   "kadath-empty-hall",
+   "kadath-herald",
+   "kadath-arch-dreamer",
+   "kadath-farewell"
+  ],
+  "sunset-city": [
+   "sunset-city"
+  ],
+  "bronze-gate": [
+   "bronze-gate-valley"
+  ],
+  "ilek-vad": [
+   "ilek-vad-glass"
+  ],
+  "xura": [
+   "xura-wind"
+  ],
+  "stony-desert": [
+   "stony-desert-campfires"
+  ],
+  "rock-desert": [
+   "rock-desert-clopping"
+  ]
+ },
+ "namedOnly": [
+  "implan",
+  "bnazic",
+  "sydathria",
+  "gnophkehs"
+ ]
+}

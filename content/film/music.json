@@ -1,0 +1,6 @@
+[
+  {"at":"street","theme":"ulthar_skai","stems":{"bed":1,"melody":0.8},"fadeIn":1,"fadeOut":2},
+  {"at":"brink","theme":"black_ports","stems":{"bed":1,"rhythm":0.7},"from":8,"fadeOut":1},
+  {"at":"north","theme":"kadath_void","stems":{"bed":1,"rhythm":0.6},"fadeOut":3},
+  {"at":"title"}
+]

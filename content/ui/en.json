@@ -1,0 +1,17 @@
+{
+  "title": "Dreamlands", "begin": "Press any key to dream", "resume": "Continue", "chart": "Sea chart",
+  "dusk": "Wait for dusk", "fullMoon": "Wait for the full moon", "dawn": "Wait for dawn",
+  "wake": "Return to the Gate", "settings": "Settings", "quit": "Quit", "back": "Back",
+  "saves": "Saved dreams", "start": "New dream", "load": "Load", "delete": "Delete", "confirm": "Confirm deletion", "cancel": "Cancel",
+  "seen": "places", "unstick": "Free me", "flyTo": "Click a place to fly there.", "routeHints": "Travel hints",
+  "language": "Language", "lang": "English", "voice": "Voice", "text": "Subtitles", "automatic": "Read on arrival",
+  "master": "Master volume", "speech": "Narration", "music": "Music", "ambience": "World sounds",
+  "auto": "Automatic", "medium": "Medium", "ultra": "Ultra", "integrated": "Integrated",
+  "quality": "Picture quality", "low": "Low", "high": "High", "free": "Free flight", "speed": "Mouse speed",
+  "invert": "Invert vertical", "on": "On", "off": "Off",
+  "surface": "The Dreamlands", "clouds": "The cloud sea", "seabed": "Beneath the sea",
+  "underworld": "The underworld", "moon": "The moon", "void": "The aether", "threshold": "The threshold",
+  "sunset": "The sunset city", "boston": "Boston", "memories": "Echoes", "play": "Listen", "close": "Close",
+  "pan": "Pan", "zoom": "Zoom", "select": "Choose",
+  "story": "Story mode", "chapters": "Chapters", "next": "Next chapter", "toTitle": "Back to the title"
+}

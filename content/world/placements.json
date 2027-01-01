@@ -1,0 +1,11 @@
+{
+  "deeper-slumber": { "frame": "threshold", "position": [0,-72,300] },
+  "cavern-flame": { "frame": "threshold", "position": [0,0,0] },
+  "moon-city": { "frame": "moon", "position": [0,12,0] },
+  "moon-fungi": { "frame": "moon", "position": [780,80,-620] },
+  "sunset-city": { "frame": "sunset", "position": [0,60,0] },
+  "bronze-gate": { "frame": "surface", "position": [-4560,110,1752] },
+  "outer-void": { "frame": "void", "position": [0,0,0] },
+  "mhor": { "frame": "surface", "position": [16960,108,2096.0288] },
+  "basalt-pillars": { "frame": "surface", "position": [-17280,-637.5354,8177.0432] }
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>幻梦境</title>
+  <style>
+    body { margin: 0; background: #101921; overflow: hidden }
+    body > canvas { display: block; width: 100vw; height: 100vh }
+    output { position: fixed; left: 14px; bottom: 14px; padding: 7px 12px; background: #081521ce;
+      color: #f5e5be; font: 12px/1.5 monospace; font-variant-numeric: tabular-nums; pointer-events: none }
+  </style>
+</head>
+<body>
+  <canvas></canvas>
+  <output hidden></output>
+  <div id="dream"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

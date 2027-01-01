@@ -1,0 +1,46 @@
+import type { SiteDef } from '../../core/site.ts'
+import { bed, court, landing, origin, square, temple, terrain } from './plan.ts'
+
+export const site:SiteDef={
+  id:'sunken-city',scene:6,frame:'surface',zone:'seabed',origin,yaw:0,radius:215,terrain,
+  realm:{id:'sublime',inks:[0xa2d4c7,0x496f83,0xe0cc96],paper:0x32627e,shadowFloor:.018},
+  light:{name:'Fathoms',sky:true,sun:true,ambient:0x73c8ce,direct:0xffe3b6,horizon:0x104052,
+    hazeDistance:180,time:{mode:'clock'}},
+  owns:{'sunken-city':'avenue'},
+  anchors:{
+    avenue:{position:[0,0,0],landmark:'processional-way'},
+    'sunken-hills':{position:[0,bed(0,65),65]},
+    'sunken-city-entry':{position:[0,36,0]},'sunken-city-exit':{position:landing},
+    'temple-entry':{position:[-24,1.8,-34]},'temple-exit':{position:[-24,1.8,-39]},
+    temple:{position:temple},square:{position:square},
+    'court-entry':{position:[13,13.5,104]},'court-exit':{position:[13,13.5,112]},court:{position:court},
+  },
+  views:[
+    {name:'moonlit-water',eye:[28,68,12],target:[-12,6,-13],fov:63,reveal:{target:'dome',minShare:.008,veil:true,hours:[19,5]}},
+    {name:'descent',eye:[16,23,-15],target:[-19,10,-39],fov:60},
+    {name:'sphinxes',eye:[-23,2,16],target:[-24,6,-29],fov:61},
+    {name:'oculus',eye:[-24,3.8,-37],target:[-24,9,-52],fov:75},
+    {name:'square',eye:[-8,3,47],target:[-27,4,20],fov:64},
+    {name:'roofs',eye:[-8,31,32],target:[12,9,83],fov:62},
+    {name:'climb',eye:[7,7.6,69],target:[5,18,103],fov:59},
+    {name:'monolith',eye:[5,15.5,89],target:[11,19,126],fov:43},
+    {name:'round-windows',eye:[6,15.5,98],target:[-4,16.5,109],fov:58},
+    {name:'inside-court',eye:[18,15.6,118],target:[10,19,128],fov:69},
+    {name:'gallery',eye:[-11,8,5],target:[-13,10,-7],fov:60},
+    {name:'sunbeams',eye:[-8,3,6],target:[-29,23,-15],fov:73},
+    {name:'four-towers',eye:[40,33,96],target:[11,17,119],fov:58},
+    {name:'bluestone',eye:[-27.5,3,-.5],target:[-12,7,4],fov:63},
+    {name:'return',eye:[1,2,-25],target:[-2,7,-48],fov:61},
+  ],
+  must:[
+    {text:'月下船影',evidence:'view',view:'moonlit-water'},
+    {text:'神庙穹顶',evidence:'geometry',name:'dome'},
+    {text:'狮身人面像大道',evidence:'geometry',name:'sphinx'},
+    {text:'广场',evidence:'view',view:'square'},
+    {text:'海豚',evidence:'geometry',name:'dolphins'},
+    {text:'上坡的街巷',evidence:'view',view:'climb'},
+    {text:'独院四角各一座塔',evidence:'geometry',name:'corner-tower'},
+    {text:'磷光鱼映亮圆窗',evidence:'view',view:'round-windows'},
+    {text:'倒悬的人影',evidence:'view',view:'monolith'},
+  ],
+}

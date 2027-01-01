@@ -1,0 +1,2477 @@
+[
+ {
+  "id": "P1",
+  "chapter": 0,
+  "seconds": 4,
+  "hour": 0,
+  "view": "outer-void:0",
+  "move": {
+   "push": 20
+  },
+  "fade": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "P2",
+  "chapter": 0,
+  "seconds": 6,
+  "hour": 21,
+  "view": "basalt-pillars:0",
+  "move": {
+   "truck": 40
+  }
+ },
+ {
+  "id": "P3",
+  "chapter": 0,
+  "seconds": 6,
+  "hour": 18.2,
+  "view": "crystal-headlands:0",
+  "move": {
+   "push": 10,
+   "truck": 14
+  }
+ },
+ {
+  "id": "P9",
+  "chapter": 0,
+  "seconds": 6,
+  "hour": 16.5,
+  "view": "bronze-gate:0",
+  "move": {
+   "push": 5,
+   "crane": 1.5
+  }
+ },
+ {
+  "id": "P4",
+  "chapter": 0,
+  "seconds": 5,
+  "hour": 6.7,
+  "view": "thran:0",
+  "move": {
+   "crane": 20
+  }
+ },
+ {
+  "id": "P5",
+  "chapter": 0,
+  "seconds": 5,
+  "hour": 12,
+  "view": "moon-fungi:0",
+  "move": {
+   "push": 6
+  }
+ },
+ {
+  "id": "P6",
+  "chapter": 0,
+  "seconds": 5,
+  "hour": 23,
+  "view": "sunken-city:1",
+  "move": {
+   "push": 4
+  },
+  "day": 14
+ },
+ {
+  "id": "P7",
+  "chapter": 0,
+  "seconds": 8,
+  "hour": 23,
+  "view": "sentinels:1",
+  "move": {
+   "push": 60,
+   "zoom": 9
+  },
+  "exposure": 1.4,
+  "elapsed": 20
+ },
+ {
+  "id": "P8",
+  "chapter": 0,
+  "seconds": 6,
+  "black": true,
+  "title": [
+   "THE DREAMLANDS",
+   "幻梦境"
+  ],
+  "fade": [
+   1.5,
+   1.5
+  ]
+ },
+ {
+  "id": "101",
+  "chapter": 1,
+  "seconds": 11,
+  "hour": 12,
+  "view": "cavern-flame:1",
+  "move": {
+   "push": 1.2
+  },
+  "easeIn": true,
+  "easeOut": true,
+  "fade": [
+   2,
+   0
+  ],
+  "traveller": {
+   "at": [
+    0,
+    6,
+    -46
+   ],
+   "to": [
+    0,
+    0.6,
+    -28
+   ]
+  }
+ },
+ {
+  "id": "102",
+  "chapter": 1,
+  "seconds": 11,
+  "hour": 12,
+  "view": "cavern-flame:0",
+  "move": {
+   "push": 6
+  }
+ },
+ {
+  "id": "103",
+  "chapter": 1,
+  "seconds": 14,
+  "hour": 12,
+  "view": "deeper-slumber:0",
+  "move": {
+   "push": 3,
+   "tilt": 22
+  },
+  "easeIn": true,
+  "easeOut": true
+ },
+ {
+  "id": "104",
+  "chapter": 1,
+  "seconds": 9,
+  "hour": 12,
+  "view": "deeper-slumber:2",
+  "move": {
+   "push": 5
+  },
+  "exposure": 1.6,
+  "traveller": {
+   "at": [
+    0,
+    -1.5,
+    24.2
+   ],
+   "to": [
+    0.2,
+    -4.2,
+    35.5
+   ]
+  }
+ },
+ {
+  "id": "105",
+  "chapter": 1,
+  "seconds": 13,
+  "hour": 22,
+  "view": "enchanted-wood:0",
+  "move": {
+   "push": 9
+  }
+ },
+ {
+  "id": "106",
+  "chapter": 1,
+  "seconds": 7,
+  "hour": 22,
+  "view": "enchanted-wood:2",
+  "move": {
+   "push": 2.5
+  },
+  "aperture": 0.05,
+  "focus": 2.5,
+  "focusTo": 14
+ },
+ {
+  "id": "107",
+  "chapter": 1,
+  "seconds": 9,
+  "hour": 23,
+  "view": "enchanted-wood:4",
+  "move": {
+   "push": 3.5
+  },
+  "exposure": 2.2,
+  "events": [
+   {
+    "site": "enchanted-wood",
+    "name": "stir",
+    "at": 2
+   }
+  ]
+ },
+ {
+  "id": "108",
+  "chapter": 1,
+  "seconds": 10,
+  "hour": 23,
+  "view": "enchanted-wood:3",
+  "move": {
+   "orbit": -20
+  }
+ },
+ {
+  "id": "109",
+  "chapter": 1,
+  "seconds": 14,
+  "hour": 23,
+  "view": "enchanted-wood:1",
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -6,
+     9,
+     9
+    ],
+    "target": [
+     5,
+     0,
+     8.5
+    ],
+    "fov": 54
+   },
+   {
+    "at": 14,
+    "view": "enchanted-wood:1"
+   }
+  ],
+  "easeOut": true
+ },
+ {
+  "id": "110",
+  "chapter": 1,
+  "seconds": 22,
+  "hour": [
+   6.1,
+   8
+  ],
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     2.8,
+     44,
+     24
+    ],
+    "target": [
+     -284.9,
+     23.0,
+     301.9
+    ],
+    "fov": 60
+   },
+   {
+    "at": 5,
+    "eye": [
+     1.6,
+     85,
+     38.7
+    ],
+    "target": [
+     -295.7,
+     50.0,
+     306.4
+    ],
+    "fov": 60
+   },
+   {
+    "at": 22,
+    "eye": [
+     0,
+     172,
+     70
+    ],
+    "target": [
+     -323.6,
+     122.9,
+     305.1
+    ],
+    "fov": 56
+   }
+  ],
+  "place": "enchanted-wood",
+  "easeOut": true
+ },
+ {
+  "id": "201",
+  "chapter": 2,
+  "seconds": 12,
+  "hour": 7.6,
+  "view": "ulthar:1",
+  "move": {
+   "push": 20,
+   "truck": -60
+  }
+ },
+ {
+  "id": "202",
+  "chapter": 2,
+  "seconds": 7,
+  "hour": 9,
+  "view": "nir:0",
+  "move": {
+   "push": 5
+  }
+ },
+ {
+  "id": "203",
+  "chapter": 2,
+  "seconds": 7,
+  "hour": 10,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     4.8,
+     0.7,
+     -9.5
+    ],
+    "target": [
+     0,
+     0.6,
+     0
+    ],
+    "fov": 50
+   },
+   {
+    "at": 4,
+    "eye": [
+     3.2,
+     1.2,
+     -1.6
+    ],
+    "target": [
+     0,
+     0.8,
+     -1.7
+    ],
+    "fov": 60
+   },
+   {
+    "at": 7,
+    "eye": [
+     5,
+     1.4,
+     4.5
+    ],
+    "target": [
+     0,
+     0.9,
+     -2.4
+    ],
+    "fov": 56
+   }
+  ],
+  "traveller": {
+   "at": [
+    -1110.8,
+    22.8,
+    3800
+   ],
+   "to": [
+    -1107.3,
+    23,
+    3843
+   ],
+   "ride": "horse"
+  },
+  "follow": "traveller"
+ },
+ {
+  "id": "204",
+  "chapter": 2,
+  "seconds": 9,
+  "hour": 11,
+  "view": "hatheg-kla:0",
+  "move": {
+   "push": 60
+  }
+ },
+ {
+  "id": "205",
+  "chapter": 2,
+  "seconds": 13,
+  "hour": 23,
+  "view": "hatheg-kla:1",
+  "move": {
+   "orbit": 22
+  },
+  "day": 14
+ },
+ {
+  "id": "206",
+  "chapter": 2,
+  "seconds": 9,
+  "hour": 15,
+  "view": "mt-thurai:0",
+  "move": {
+   "push": 3,
+   "tilt": 6
+  }
+ },
+ {
+  "id": "207",
+  "chapter": 2,
+  "seconds": 9,
+  "hour": 16.5,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -54,
+     60,
+     26
+    ],
+    "target": [
+     36,
+     -4,
+     30
+    ],
+    "fov": 48
+   }
+  ],
+  "move": {
+   "orbit": 26
+  },
+  "place": "ulthar"
+ },
+ {
+  "id": "208",
+  "chapter": 2,
+  "seconds": 10,
+  "hour": 18.1,
+  "view": "ulthar:2",
+  "move": {
+   "push": 6
+  }
+ },
+ {
+  "id": "209",
+  "chapter": 2,
+  "seconds": 7,
+  "hour": 18.6,
+  "view": "ulthar:3",
+  "move": {
+   "orbit": -14
+  }
+ },
+ {
+  "id": "210",
+  "chapter": 2,
+  "seconds": 18,
+  "hour": [
+   17.6,
+   21.3
+  ],
+  "view": "ulthar:0",
+  "move": {
+   "push": 4
+  },
+  "day": 13,
+  "events": [
+   {
+    "site": "ulthar",
+    "name": "roofs",
+    "at": 5
+   }
+  ]
+ },
+ {
+  "id": "211",
+  "chapter": 2,
+  "seconds": 14,
+  "hour": 20.95,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -1497,
+     81.8,
+     3532.5
+    ],
+    "target": [
+     -1489.6,
+     85,
+     3521.5
+    ],
+    "fov": 44
+   },
+   {
+    "at": 14,
+    "eye": [
+     -1497.5,
+     81.6,
+     3533
+    ],
+    "target": [
+     -1489.4,
+     88,
+     3521
+    ],
+    "fov": 50
+   }
+  ],
+  "day": 14,
+  "elapsed": 2503
+ },
+ {
+  "id": "301",
+  "chapter": 3,
+  "seconds": 9,
+  "hour": 16,
+  "view": "dylath-leen:6",
+  "move": {
+   "push": 3,
+   "truck": 2.5
+  }
+ },
+ {
+  "id": "302",
+  "chapter": 3,
+  "seconds": 9,
+  "hour": 18.5,
+  "view": "dylath-leen:1",
+  "move": {
+   "push": 7
+  }
+ },
+ {
+  "id": "303",
+  "chapter": 3,
+  "seconds": 11,
+  "hour": 18.8,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -26,
+     3.4,
+     170
+    ],
+    "target": [
+     -40.4,
+     4.6,
+     238.5
+    ],
+    "fov": 33
+   },
+   {
+    "at": 11,
+    "eye": [
+     -26,
+     3.4,
+     170.6
+    ],
+    "target": [
+     -47,
+     4.6,
+     237
+    ],
+    "fov": 31
+   }
+  ],
+  "place": "dylath-leen",
+  "traveller": {
+   "passage": "black-galley",
+   "segment": 0,
+   "from": 2
+  }
+ },
+ {
+  "id": "304",
+  "chapter": 3,
+  "seconds": 13,
+  "hour": 23,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     46,
+     96,
+     27
+    ],
+    "target": [
+     -6,
+     30,
+     -10
+    ],
+    "fov": 50
+   },
+   {
+    "at": 8,
+    "eye": [
+     17,
+     44,
+     -2
+    ],
+    "target": [
+     -12,
+     14,
+     -31
+    ],
+    "fov": 58
+   },
+   {
+    "at": 13,
+    "eye": [
+     12,
+     26,
+     -13
+    ],
+    "target": [
+     -19,
+     10,
+     -39
+    ],
+    "fov": 60
+   }
+  ],
+  "place": "sunken-city",
+  "day": 14
+ },
+ {
+  "id": "305",
+  "chapter": 3,
+  "seconds": 10,
+  "hour": 23,
+  "view": "sunken-city:5",
+  "move": {
+   "push": 26
+  },
+  "day": 14
+ },
+ {
+  "id": "306",
+  "chapter": 3,
+  "seconds": 11,
+  "hour": 23,
+  "view": "sunken-city:2",
+  "move": {
+   "push": 22
+  },
+  "day": 14
+ },
+ {
+  "id": "307",
+  "chapter": 3,
+  "seconds": 7,
+  "hour": 23,
+  "view": "sunken-city:3",
+  "move": {
+   "orbit": 30
+  },
+  "day": 14
+ },
+ {
+  "id": "308",
+  "chapter": 3,
+  "seconds": 16,
+  "hour": [
+   17.6,
+   19.6
+  ],
+  "view": "baharna:0",
+  "move": {
+   "push": 70
+  }
+ },
+ {
+  "id": "309",
+  "chapter": 3,
+  "seconds": 7,
+  "hour": 10,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -12,
+     1.5,
+     11
+    ],
+    "target": [
+     0,
+     1,
+     0
+    ],
+    "fov": 46
+   },
+   {
+    "at": 7,
+    "eye": [
+     -22,
+     9,
+     27
+    ],
+    "target": [
+     -6,
+     -1,
+     0
+    ],
+    "fov": 58
+   }
+  ],
+  "place": "ngranek",
+  "traveller": {
+   "at": [
+    34,
+    -8.85,
+    18
+   ],
+   "to": [
+    26,
+    -5.9,
+    13.3
+   ]
+  },
+  "follow": "traveller",
+  "easeOut": true
+ },
+ {
+  "id": "310",
+  "chapter": 3,
+  "seconds": 26,
+  "hour": [
+   16.6,
+   17.5
+  ],
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -255,
+     120,
+     -235
+    ],
+    "target": [
+     -195,
+     112,
+     -390
+    ],
+    "fov": 32
+   },
+   {
+    "at": 9,
+    "eye": [
+     -330,
+     95,
+     -80
+    ],
+    "target": [
+     -186,
+     100,
+     -390
+    ],
+    "fov": 36
+   },
+   {
+    "at": 26,
+    "eye": [
+     -430,
+     70,
+     150
+    ],
+    "target": [
+     -181,
+     100,
+     -390
+    ],
+    "fov": 36
+   }
+  ],
+  "place": "ngranek",
+  "easeIn": true,
+  "easeOut": true
+ },
+ {
+  "id": "401",
+  "chapter": 4,
+  "seconds": 14,
+  "hour": 8,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -2010,
+     65,
+     2630
+    ],
+    "target": [
+     -1900,
+     57,
+     2520
+    ],
+    "fov": 62
+   },
+   {
+    "at": 5,
+    "eye": [
+     -1890,
+     62,
+     2513
+    ],
+    "target": [
+     -1770,
+     55,
+     2412
+    ],
+    "fov": 62
+   },
+   {
+    "at": 10,
+    "eye": [
+     -1775,
+     58.5,
+     2420
+    ],
+    "target": [
+     -1660,
+     53,
+     2366
+    ],
+    "fov": 62
+   },
+   {
+    "at": 14,
+    "eye": [
+     -1690,
+     56.5,
+     2361
+    ],
+    "target": [
+     -1560,
+     52,
+     2408
+    ],
+    "fov": 62
+   }
+  ]
+ },
+ {
+  "id": "402",
+  "chapter": 4,
+  "seconds": 8,
+  "hour": 9.5,
+  "view": "nir:2",
+  "move": {
+   "truck": 3
+  },
+  "aperture": 0.012,
+  "focus": 14
+ },
+ {
+  "id": "403",
+  "chapter": 4,
+  "seconds": 12,
+  "hour": 10,
+  "keys": [
+   {
+    "at": 0,
+    "view": "kiran:0"
+   },
+   {
+    "at": 12,
+    "eye": [
+     -20,
+     78,
+     112
+    ],
+    "target": [
+     0,
+     74,
+     6
+    ],
+    "fov": 39
+   }
+  ],
+  "place": "kiran",
+  "easeOut": true
+ },
+ {
+  "id": "404",
+  "chapter": 4,
+  "seconds": 7,
+  "hour": 10,
+  "view": "kiran:2",
+  "move": {
+   "push": 5
+  }
+ },
+ {
+  "id": "405",
+  "chapter": 4,
+  "seconds": 8,
+  "hour": 14,
+  "view": "wayside-harp:1",
+  "move": {
+   "orbit": 24
+  }
+ },
+ {
+  "id": "406",
+  "chapter": 4,
+  "seconds": 9,
+  "hour": 13,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     7.6,
+     18.1,
+     36.5
+    ],
+    "target": [
+     -5,
+     22,
+     13
+    ],
+    "fov": 51
+   },
+   {
+    "at": 9,
+    "eye": [
+     3.3,
+     19.4,
+     28.4
+    ],
+    "target": [
+     -9.3,
+     23.3,
+     4.9
+    ],
+    "fov": 51
+   }
+  ],
+  "place": "kled"
+ },
+ {
+  "id": "407",
+  "chapter": 4,
+  "seconds": 11,
+  "hour": 16.2,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -24,
+     2.4,
+     -100
+    ],
+    "target": [
+     -12,
+     3.4,
+     -60
+    ],
+    "fov": 56
+   },
+   {
+    "at": 11,
+    "eye": [
+     -19,
+     1.9,
+     -79
+    ],
+    "target": [
+     -4,
+     1.6,
+     -58
+    ],
+    "fov": 58
+   }
+  ],
+  "place": "bronze-gate",
+  "easeOut": true
+ },
+ {
+  "id": "408",
+  "chapter": 4,
+  "seconds": 9,
+  "hour": 6,
+  "view": "oukranos:0",
+  "move": {
+   "push": 4,
+   "truck": -8
+  }
+ },
+ {
+  "id": "409",
+  "chapter": 4,
+  "seconds": 23,
+  "hour": [
+   5.7,
+   7.1
+  ],
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -393.9,
+     41.1,
+     81.7
+    ],
+    "target": [
+     4.1,
+     170.1,
+     22.7
+    ],
+    "fov": 56
+   }
+  ],
+  "move": {
+   "push": 58,
+   "crane": 67
+  },
+  "place": "thran",
+  "easeOut": true
+ },
+ {
+  "id": "410",
+  "chapter": 4,
+  "seconds": 9,
+  "hour": 9,
+  "view": "thran:3",
+  "move": {
+   "orbit": -32
+  }
+ },
+ {
+  "id": "411",
+  "chapter": 4,
+  "seconds": 10,
+  "hour": 9.5,
+  "view": "thran:1",
+  "move": {
+   "truck": -26
+  }
+ },
+ {
+  "id": "501",
+  "chapter": 5,
+  "seconds": 12,
+  "hour": 8.5,
+  "view": "celephais:0",
+  "move": {
+   "push": 110
+  }
+ },
+ {
+  "id": "502",
+  "chapter": 5,
+  "seconds": 6,
+  "hour": 10,
+  "view": "celephais:2",
+  "move": {
+   "push": 7
+  }
+ },
+ {
+  "id": "503",
+  "chapter": 5,
+  "seconds": 8,
+  "hour": 11,
+  "view": "celephais:4",
+  "move": {
+   "push": 2,
+   "orbit": 4.5
+  }
+ },
+ {
+  "id": "504",
+  "chapter": 5,
+  "seconds": 6,
+  "hour": 11,
+  "view": "celephais:1",
+  "move": {
+   "push": 10
+  }
+ },
+ {
+  "id": "505",
+  "chapter": 5,
+  "seconds": 8,
+  "hour": 15,
+  "view": "celephais:7",
+  "move": {
+   "push": 34
+  }
+ },
+ {
+  "id": "506",
+  "chapter": 5,
+  "seconds": 7,
+  "hour": 16,
+  "view": "tanarian-hills:2",
+  "move": {
+   "push": 10
+  }
+ },
+ {
+  "id": "507",
+  "chapter": 5,
+  "seconds": 18,
+  "hour": 17,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     52,
+     10,
+     66
+    ],
+    "target": [
+     0,
+     8,
+     -10
+    ],
+    "fov": 46
+   },
+   {
+    "at": 12,
+    "eye": [
+     46,
+     4.5,
+     57
+    ],
+    "target": [
+     0,
+     7,
+     -11
+    ],
+    "fov": 49
+   },
+   {
+    "at": 18,
+    "eye": [
+     40,
+     -10,
+     50
+    ],
+    "target": [
+     0,
+     8,
+     -12
+    ],
+    "fov": 52
+   }
+  ],
+  "traveller": {
+   "passage": "celephais-serannian",
+   "segment": 1,
+   "from": 6
+  },
+  "follow": "ship"
+ },
+ {
+  "id": "508",
+  "chapter": 5,
+  "seconds": 11,
+  "hour": 17.3,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -46,
+     30,
+     70
+    ],
+    "target": [
+     0,
+     2,
+     -30
+    ],
+    "fov": 52
+   },
+   {
+    "at": 11,
+    "eye": [
+     -60,
+     12,
+     40
+    ],
+    "target": [
+     0,
+     4,
+     -20
+    ],
+    "fov": 52
+   }
+  ],
+  "traveller": {
+   "passage": "celephais-serannian",
+   "segment": 1,
+   "from": 80
+  },
+  "follow": "ship"
+ },
+ {
+  "id": "509",
+  "chapter": 5,
+  "seconds": 14,
+  "hour": 17.4,
+  "view": "serannian:0",
+  "move": {
+   "push": 60,
+   "crane": 14
+  }
+ },
+ {
+  "id": "601",
+  "chapter": 6,
+  "seconds": 11,
+  "hour": 6.6,
+  "view": "zar:0",
+  "move": {
+   "truck": 40
+  }
+ },
+ {
+  "id": "602",
+  "chapter": 6,
+  "seconds": 13,
+  "hour": 12,
+  "view": "thalarion:0",
+  "move": {
+   "push": 30,
+   "crane": 6
+  }
+ },
+ {
+  "id": "603",
+  "chapter": 6,
+  "seconds": 10,
+  "hour": 12,
+  "view": "thalarion:2",
+  "move": {
+   "push": 20
+  }
+ },
+ {
+  "id": "604",
+  "chapter": 6,
+  "seconds": 9,
+  "hour": 14,
+  "view": "xura:0",
+  "move": {
+   "truck": 16
+  }
+ },
+ {
+  "id": "605",
+  "chapter": 6,
+  "seconds": 11,
+  "hour": 21.5,
+  "keys": [
+   {
+    "at": 0,
+    "view": "crystal-headlands:0"
+   },
+   {
+    "at": 11,
+    "eye": [
+     0,
+     9,
+     215
+    ],
+    "target": [
+     0,
+     62,
+     60
+    ],
+    "fov": 60
+   }
+  ],
+  "day": 14,
+  "place": "crystal-headlands"
+ },
+ {
+  "id": "606",
+  "chapter": 6,
+  "seconds": 13,
+  "hour": 22,
+  "view": "sona-nyl:2",
+  "move": {
+   "push": 22,
+   "crane": 6
+  },
+  "day": 14
+ },
+ {
+  "id": "607",
+  "chapter": 6,
+  "seconds": 10,
+  "hour": 18,
+  "view": "sarnath:0",
+  "move": {
+   "push": 5
+  }
+ },
+ {
+  "id": "608",
+  "chapter": 6,
+  "seconds": 7,
+  "hour": 18.3,
+  "view": "sarnath:2",
+  "move": {
+   "orbit": 26
+  }
+ },
+ {
+  "id": "609",
+  "chapter": 6,
+  "seconds": 15,
+  "hour": [
+   18.6,
+   19.6
+  ],
+  "view": "sarnath:0",
+  "move": {
+   "push": 10
+  },
+  "day": 16,
+  "elapsed": 130
+ },
+ {
+  "id": "613",
+  "chapter": 6,
+  "seconds": 11,
+  "hour": 18.4,
+  "view": "ilek-vad:0",
+  "move": {
+   "push": 70,
+   "crane": 8
+  }
+ },
+ {
+  "id": "614",
+  "chapter": 6,
+  "seconds": 9,
+  "hour": 12,
+  "view": "gnorri:0",
+  "move": {
+   "push": 14
+  }
+ },
+ {
+  "id": "610",
+  "chapter": 6,
+  "seconds": 13,
+  "hour": 19,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     12,
+     7,
+     48
+    ],
+    "target": [
+     0,
+     22,
+     -90
+    ],
+    "fov": 62
+   },
+   {
+    "at": 13,
+    "eye": [
+     18,
+     12,
+     64
+    ],
+    "target": [
+     0,
+     36,
+     -130
+    ],
+    "fov": 58
+   }
+  ],
+  "exposure": 1.25,
+  "traveller": {
+   "passage": "black-galley",
+   "segment": 1,
+   "from": -62
+  },
+  "follow": "ship"
+ },
+ {
+  "id": "611",
+  "chapter": 6,
+  "seconds": 9,
+  "hour": 18.6,
+  "view": "basalt-pillars:4",
+  "move": {
+   "truck": 160
+  }
+ },
+ {
+  "id": "612",
+  "chapter": 6,
+  "seconds": 24,
+  "hour": 19,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     34,
+     16,
+     52
+    ],
+    "target": [
+     0,
+     3,
+     -10
+    ],
+    "fov": 52
+   },
+   {
+    "at": 12,
+    "eye": [
+     40,
+     22,
+     10
+    ],
+    "target": [
+     0,
+     -4,
+     -16
+    ],
+    "fov": 56
+   },
+   {
+    "at": 24,
+    "eye": [
+     20,
+     46,
+     40
+    ],
+    "target": [
+     0,
+     -30,
+     -40
+    ],
+    "fov": 60
+   }
+  ],
+  "traveller": {
+   "passage": "black-galley",
+   "segment": 1,
+   "from": -11
+  },
+  "follow": "ship"
+ },
+ {
+  "id": "701",
+  "chapter": 7,
+  "seconds": 11,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -50,
+     16,
+     60
+    ],
+    "target": [
+     0,
+     2,
+     -20
+    ],
+    "fov": 50
+   },
+   {
+    "at": 11,
+    "eye": [
+     -60,
+     6,
+     20
+    ],
+    "target": [
+     0,
+     4,
+     -14
+    ],
+    "fov": 50
+   }
+  ],
+  "traveller": {
+   "passage": "black-galley",
+   "segment": 2,
+   "from": 30
+  },
+  "follow": "ship"
+ },
+ {
+  "id": "702",
+  "chapter": 7,
+  "seconds": 10,
+  "hour": 12,
+  "view": "moon-fungi:0",
+  "move": {
+   "push": 14
+  }
+ },
+ {
+  "id": "703",
+  "chapter": 7,
+  "seconds": 9,
+  "hour": 12,
+  "view": "moon-city:0",
+  "move": {
+   "truck": 20,
+   "zoom": 10
+  }
+ },
+ {
+  "id": "704",
+  "chapter": 7,
+  "seconds": 9,
+  "hour": 12,
+  "view": "moon-city:2",
+  "move": {
+   "push": 9
+  }
+ },
+ {
+  "id": "705",
+  "chapter": 7,
+  "seconds": 15,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     7,
+     3,
+     12
+    ],
+    "target": [
+     0,
+     0,
+     -6
+    ],
+    "fov": 55
+   },
+   {
+    "at": 15,
+    "eye": [
+     4,
+     -7,
+     14
+    ],
+    "target": [
+     0,
+     2,
+     -4
+    ],
+    "fov": 55
+   }
+  ],
+  "traveller": {
+   "passage": "cats",
+   "segment": 0,
+   "from": 2
+  },
+  "follow": "traveller"
+ },
+ {
+  "id": "706",
+  "chapter": 7,
+  "seconds": 11,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     8,
+     5,
+     9
+    ],
+    "target": [
+     0,
+     0,
+     0
+    ],
+    "fov": 55
+   },
+   {
+    "at": 11,
+    "eye": [
+     5,
+     9,
+     6
+    ],
+    "target": [
+     0,
+     -2,
+     0
+    ],
+    "fov": 60
+   }
+  ],
+  "traveller": {
+   "passage": "night-gaunts",
+   "segment": 1,
+   "from": 4
+  },
+  "follow": "traveller",
+  "exposure": 2.2
+ },
+ {
+  "id": "707",
+  "chapter": 7,
+  "seconds": 9,
+  "hour": 12,
+  "view": "thok:0",
+  "move": {
+   "push": 60,
+   "crane": -160
+  },
+  "exposure": 2.2
+ },
+ {
+  "id": "708",
+  "chapter": 7,
+  "seconds": 11,
+  "hour": 12,
+  "view": "pnath:1",
+  "move": {
+   "truck": 6
+  }
+ },
+ {
+  "id": "713",
+  "chapter": 7,
+  "seconds": 8,
+  "hour": 12,
+  "view": "underground-sea:0",
+  "move": {
+   "push": 30
+  }
+ },
+ {
+  "id": "709",
+  "chapter": 7,
+  "seconds": 8,
+  "hour": 12,
+  "view": "gug-city:1",
+  "move": {
+   "push": 5
+  }
+ },
+ {
+  "id": "710",
+  "chapter": 7,
+  "seconds": 9,
+  "hour": 12,
+  "view": "koth:0",
+  "move": {
+   "push": 16
+  },
+  "easeIn": true
+ },
+ {
+  "id": "714",
+  "chapter": 7,
+  "seconds": 13,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     0.8,
+     5.2,
+     11
+    ],
+    "target": [
+     0,
+     9,
+     -6
+    ],
+    "fov": 58
+   },
+   {
+    "at": 13,
+    "eye": [
+     0.8,
+     8.6,
+     5
+    ],
+    "target": [
+     0,
+     25,
+     -28
+    ],
+    "fov": 62
+   }
+  ],
+  "place": "koth",
+  "traveller": {
+   "at": [
+    0,
+    4.55,
+    2
+   ],
+   "to": [
+    0,
+    16.55,
+    -14
+   ]
+  }
+ },
+ {
+  "id": "801",
+  "chapter": 8,
+  "seconds": 11,
+  "hour": 15,
+  "view": "inganok:2",
+  "move": {
+   "push": 30
+  }
+ },
+ {
+  "id": "802",
+  "chapter": 8,
+  "seconds": 9,
+  "hour": 15,
+  "view": "inganok:5",
+  "move": {
+   "push": 6,
+   "crane": 24
+  }
+ },
+ {
+  "id": "803",
+  "chapter": 8,
+  "seconds": 7,
+  "hour": 15,
+  "view": "inganok:7",
+  "move": {
+   "push": 9
+  }
+ },
+ {
+  "id": "804",
+  "chapter": 8,
+  "seconds": 8,
+  "hour": 17,
+  "view": "onyx-path:0",
+  "move": {
+   "push": 5,
+   "tilt": 16
+  }
+ },
+ {
+  "id": "805",
+  "chapter": 8,
+  "seconds": 20,
+  "hour": 17,
+  "keys": [
+   {
+    "at": 0,
+    "view": "giant-quarry:0"
+   },
+   {
+    "at": 20,
+    "eye": [
+     -60,
+     190,
+     20
+    ],
+    "target": [
+     -500,
+     -250,
+     -400
+    ],
+    "fov": 60
+   }
+  ],
+  "place": "giant-quarry",
+  "easeOut": true
+ },
+ {
+  "id": "806",
+  "chapter": 8,
+  "seconds": 8,
+  "hour": 21,
+  "view": "leng:1",
+  "move": {
+   "truck": 9
+  }
+ },
+ {
+  "id": "807",
+  "chapter": 8,
+  "seconds": 10,
+  "hour": 22,
+  "view": "leng:4",
+  "move": {
+   "truck": 2,
+   "zoom": 20
+  }
+ },
+ {
+  "id": "812",
+  "chapter": 8,
+  "seconds": 8,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "view": "valley-spiders:1"
+   },
+   {
+    "at": 8,
+    "eye": [
+     0.5,
+     2,
+     6.5
+    ],
+    "target": [
+     -5,
+     3.2,
+     -6
+    ],
+    "fov": 50
+   }
+  ],
+  "place": "valley-spiders",
+  "exposure": 1.6
+ },
+ {
+  "id": "808",
+  "chapter": 8,
+  "seconds": 9,
+  "hour": 16,
+  "view": "monastery:1",
+  "move": {
+   "push": 14
+  }
+ },
+ {
+  "id": "809",
+  "chapter": 8,
+  "seconds": 9,
+  "hour": 12,
+  "view": "monastery:4",
+  "move": {
+   "truck": -4
+  }
+ },
+ {
+  "id": "810",
+  "chapter": 8,
+  "seconds": 9,
+  "hour": 12,
+  "view": "monastery:8",
+  "move": {
+   "push": 2.6
+  }
+ },
+ {
+  "id": "811",
+  "chapter": 8,
+  "seconds": 19,
+  "hour": 20,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -62,
+     8.2,
+     1
+    ],
+    "target": [
+     2,
+     7,
+     0
+    ],
+    "fov": 50
+   },
+   {
+    "at": 11,
+    "eye": [
+     -43,
+     5.4,
+     -2
+    ],
+    "target": [
+     2,
+     6,
+     0
+    ],
+    "fov": 46
+   },
+   {
+    "at": 19,
+    "eye": [
+     -17,
+     2.2,
+     -2.5
+    ],
+    "target": [
+     2,
+     8,
+     1
+    ],
+    "fov": 56
+   }
+  ],
+  "place": "sarkomand",
+  "easeIn": true,
+  "easeOut": true
+ },
+ {
+  "id": "901",
+  "chapter": 9,
+  "seconds": 18,
+  "hour": 23,
+  "view": "sentinels:3",
+  "move": {
+   "truck": 10
+  },
+  "exposure": 1.3,
+  "fade": [
+   3,
+   0
+  ]
+ },
+ {
+  "id": "902",
+  "chapter": 9,
+  "seconds": 24,
+  "hour": 23,
+  "view": "sentinels:1",
+  "move": {
+   "push": 60
+  },
+  "exposure": 1.4,
+  "elapsed": 8
+ },
+ {
+  "id": "903",
+  "chapter": 9,
+  "seconds": 30,
+  "hour": 23,
+  "view": "sentinels:0",
+  "move": {
+   "push": 520,
+   "crane": 230
+  },
+  "exposure": 1.5,
+  "elapsed": 20
+ },
+ {
+  "id": "904",
+  "chapter": 9,
+  "seconds": 18,
+  "hour": 23,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     7,
+     5,
+     25
+    ],
+    "target": [
+     0,
+     14,
+     -60
+    ],
+    "fov": 58
+   },
+   {
+    "at": 18,
+    "eye": [
+     -9,
+     3,
+     20
+    ],
+    "target": [
+     0,
+     26,
+     -60
+    ],
+    "fov": 66
+   }
+  ],
+  "place": "sentinels",
+  "traveller": {
+   "at": [
+    -1880,
+    170,
+    1940
+   ],
+   "to": [
+    -1240,
+    360,
+    1060
+   ],
+   "ride": "shantak"
+  },
+  "follow": "shantak",
+  "elapsed": 40,
+  "exposure": 1.6
+ },
+ {
+  "id": "1001",
+  "chapter": 10,
+  "seconds": 9,
+  "hour": 0,
+  "view": "unknown-lands:0",
+  "move": {
+   "truck": 14
+  }
+ },
+ {
+  "id": "1002",
+  "chapter": 10,
+  "seconds": 9,
+  "hour": 0,
+  "view": "kadath-pass:1",
+  "move": {
+   "push": 18
+  },
+  "exposure": 1.4
+ },
+ {
+  "id": "1003",
+  "chapter": 10,
+  "seconds": 20,
+  "hour": 0,
+  "view": "kadath:0",
+  "move": {
+   "push": 300,
+   "crane": 900
+  },
+  "day": 14
+ },
+ {
+  "id": "1004",
+  "chapter": 10,
+  "seconds": 12,
+  "hour": 0,
+  "view": "kadath:11",
+  "move": {
+   "orbit": -22
+  },
+  "day": 14
+ },
+ {
+  "id": "1005",
+  "chapter": 10,
+  "seconds": 9,
+  "hour": 0,
+  "view": "kadath:3",
+  "move": {
+   "push": -10,
+   "crane": 5
+  },
+  "traveller": {
+   "at": [
+    1,
+    2,
+    566
+   ],
+   "to": [
+    0.6,
+    2,
+    554
+   ]
+  }
+ },
+ {
+  "id": "1006",
+  "chapter": 10,
+  "seconds": 14,
+  "hour": 0,
+  "view": "kadath:2",
+  "move": {
+   "push": 9
+  },
+  "exposure": 1.5
+ },
+ {
+  "id": "1007",
+  "chapter": 10,
+  "seconds": 20,
+  "hour": 0,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     0,
+     23.9,
+     9
+    ],
+    "target": [
+     0,
+     26,
+     -30
+    ],
+    "fov": 50
+   },
+   {
+    "at": 20,
+    "eye": [
+     0,
+     23.9,
+     -3
+    ],
+    "target": [
+     0,
+     27,
+     -40
+    ],
+    "fov": 46
+   }
+  ],
+  "day": 1,
+  "place": "kadath",
+  "elapsed": 11.5,
+  "exposure": 0.5,
+  "easeIn": true
+ },
+ {
+  "id": "1008",
+  "chapter": 10,
+  "seconds": 28,
+  "hour": 0,
+  "keys": [
+   {
+    "at": 0,
+    "view": "kadath:12"
+   },
+   {
+    "at": 10,
+    "eye": [
+     -900,
+     700,
+     1500
+    ],
+    "target": [
+     0,
+     120,
+     0
+    ],
+    "fov": 54
+   },
+   {
+    "at": 28,
+    "eye": [
+     -2600,
+     -200,
+     3300
+    ],
+    "target": [
+     0,
+     -250,
+     0
+    ],
+    "fov": 50
+   }
+  ],
+  "place": "kadath",
+  "day": 14,
+  "easeIn": true,
+  "easeOut": true
+ },
+ {
+  "id": "1101",
+  "chapter": 11,
+  "seconds": 9,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     17,
+     7,
+     20
+    ],
+    "target": [
+     0,
+     1,
+     0
+    ],
+    "fov": 46
+   },
+   {
+    "at": 9,
+    "eye": [
+     12,
+     2,
+     15
+    ],
+    "target": [
+     0,
+     2,
+     0
+    ],
+    "fov": 48
+   }
+  ],
+  "traveller": {
+   "passage": "kadath",
+   "segment": 1,
+   "from": 60
+  },
+  "follow": "shantak",
+  "exposure": 1.2
+ },
+ {
+  "id": "1102",
+  "chapter": 11,
+  "seconds": 17,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     2.2,
+     4.6,
+     3.4
+    ],
+    "target": [
+     0,
+     0,
+     0
+    ],
+    "fov": 52
+   },
+   {
+    "at": 17,
+    "eye": [
+     2.6,
+     8.5,
+     3.4
+    ],
+    "target": [
+     0,
+     -2,
+     0
+    ],
+    "fov": 54
+   }
+  ],
+  "traveller": {
+   "passage": "leap",
+   "segment": 0,
+   "from": 4
+  },
+  "follow": "traveller",
+  "exposure": 1.15
+ },
+ {
+  "id": "1103",
+  "chapter": 11,
+  "seconds": 19,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -60,
+     980,
+     820
+    ],
+    "target": [
+     0,
+     300,
+     0
+    ],
+    "fov": 58
+   },
+   {
+    "at": 19,
+    "view": "sunset-city:16"
+   }
+  ],
+  "place": "sunset-city",
+  "easeOut": true,
+  "fade": [
+   4,
+   0
+  ]
+ },
+ {
+  "id": "1104",
+  "chapter": 11,
+  "seconds": 12,
+  "hour": 12,
+  "view": "sunset-city:1",
+  "move": {
+   "push": 6
+  }
+ },
+ {
+  "id": "1105",
+  "chapter": 11,
+  "seconds": 7,
+  "hour": 12,
+  "view": "sunset-city:7",
+  "move": {
+   "push": 8
+  }
+ },
+ {
+  "id": "1106",
+  "chapter": 11,
+  "seconds": 8,
+  "hour": 12,
+  "view": "sunset-city:17",
+  "move": {
+   "push": 30
+  }
+ },
+ {
+  "id": "1107",
+  "chapter": 11,
+  "seconds": 10,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "view": "sunset-city:3"
+   },
+   {
+    "at": 10,
+    "eye": [
+     2,
+     185,
+     285
+    ],
+    "target": [
+     4,
+     140,
+     90
+    ],
+    "fov": 62
+   }
+  ],
+  "place": "sunset-city"
+ },
+ {
+  "id": "1108",
+  "chapter": 11,
+  "seconds": 9,
+  "hour": 12,
+  "view": "sunset-city:10",
+  "move": {
+   "push": 9
+  }
+ },
+ {
+  "id": "1109",
+  "chapter": 11,
+  "seconds": 8,
+  "hour": 12,
+  "view": "sunset-city:14",
+  "move": {
+   "push": 14
+  }
+ },
+ {
+  "id": "1110",
+  "chapter": 11,
+  "seconds": 12,
+  "hour": 12,
+  "view": "old-boston:0",
+  "move": {
+   "push": 1.2
+  },
+  "exposure": [
+   1.8,
+   0
+  ]
+ },
+ {
+  "id": "1111",
+  "chapter": 11,
+  "seconds": 15,
+  "hour": 12,
+  "keys": [
+   {
+    "at": 0,
+    "eye": [
+     -2.2,
+     3,
+     -6
+    ],
+    "target": [
+     -3,
+     -0.5,
+     -30
+    ],
+    "fov": 58
+   },
+   {
+    "at": 15,
+    "eye": [
+     -14,
+     16,
+     -20
+    ],
+    "target": [
+     4,
+     -6,
+     -110
+    ],
+    "fov": 56
+   }
+  ],
+  "place": "old-boston",
+  "easeOut": true
+ },
+ {
+  "id": "1112",
+  "chapter": 11,
+  "seconds": 7,
+  "black": true,
+  "title": [
+   "THE DREAMLANDS",
+   "幻梦境"
+  ],
+  "fade": [
+   1.5,
+   1.2
+  ]
+ },
+ {
+  "id": "1113",
+  "chapter": 11,
+  "seconds": 7,
+  "black": true,
+  "title": [
+   "改编自 H. P. 洛夫克拉夫特的幻梦境故事",
+   "After the Dreamlands tales of H. P. Lovecraft",
+   "",
+   "画面、音乐与旁白由程序和 AI 制作",
+   "Images, music and voice made with code and AI"
+  ],
+  "fade": [
+   1.2,
+   2
+  ]
+ }
+]

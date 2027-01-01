@@ -1,0 +1,30 @@
+{
+  "palettes": ["valley","north","onyx","jungle","amber","alpine","southern","brink","nomad","steppe","moor","stony","liranian","cuppar","skai","garden","naraxa","oriab","crystal","east","leng","kadath"],
+  "colourUnits": "sRGB meadow, outcrop and sand for each palette",
+  "colours": [
+    ["9ca464","93795f","d6bb82"], ["676657","635f65","605953"],
+    ["4e4b4e","423f47","35333c"], ["547444","77735a","c8a260"],
+    ["bd914b","a0704d","e1b56c"], ["8d945b","776459","d5b76e"],
+    ["87a65a","ad7a5a","e7c882"], ["5e626b","3c3945","7d735a"],
+    ["ab9359","917250","d0ae75"], ["c2ae69","a18b62","e8c27e"],
+    ["748269","788079","a9a382"], ["b2936b","ad896a","d5b573"],
+    ["c39056","995f40","c5854c"], ["a68465","8e624d","c99766"],
+    ["cbbe70","aa7d60","dec783"], ["94b460","978661","d7be77"],
+    ["77a274","918578","e9ce91"], ["928143","955244","d18c64"],
+    ["87a962","9fa69d","f0d5a0"], ["a5a666","957759","cfaf78"],
+    ["736a62","928678","b59d81"], ["475060","454258","423f51"]
+  ],
+  "zones": {
+    "surface": { "seabed":["sublime",7], "clouds":["sublime",5], "ground":["impasto",0] },
+    "threshold": { "ground":["carved",2] }, "moon": { "ground":["carved",1] },
+    "underworld": { "ground":["carved",2] }, "void": { "space":["sublime",7] },
+    "sunset": { "ground":["sublime",6] }
+  },
+  "areas": [
+    ["basalt-pillars",3000,7,"sublime"],["ngranek",1130,5,"sublime"],
+    ["hatheg-kla",755,11,"sublime"],["mt-aran",680,5,"sublime"],
+    ["dylath-leen",511,2,"carved"],["parg",504,3,"carved"],
+    ["enchanted-wood",355,3,"carved"],["darkwood",208,3,"carved"],
+    ["kled",485,3,"impasto"]
+  ]
+}

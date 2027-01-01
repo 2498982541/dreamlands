@@ -1,0 +1,37 @@
+# 哨兵山与巨人采石场 · GPT Image
+
+## sentinel-turnaround.png
+
+参考图（按输入顺序） 首版灰模（以 ../../art-realms/K1-sentinels.png 为参考，使用下文修订句之前的提示词生成）
+
+Landscape 1536x1024 3:2. Production orthographic 3D model sheet. Neutral mid-grey clay render on plain offwhite, even soft studio light, crisp occlusion, no hatching, no scenery, no lettering, no borders. Repeat the identical frozen sculpt with perfectly consistent geometry and proportions, all extremities within frame. Reference supplies creature concept only. Three equal-height full body views across one row: straight front, front three-quarter looking toward image right, profile facing image right (raised arm closest to camera). One enormous onyx mountain sentinel, hunched canine ghoul squatting on high bent haunches. Two identical side by side separate wolf gargoyle heads looking forward on one massive torso, long narrow closed muzzles, sunken eyes, each wears a tall conical vertically ribbed stone mitre with plain double band. Massive shoulders. Anatomical RIGHT arm (viewer LEFT in front) elbow bent, huge upright five-fingered palm facing outward threateningly at head height. Left hand planted on ground. Legs merge into broad talus skirts, no plinth. Broad chiseled facets, continuous horizontal geological bedding planes cut through anatomy, worn fractured edges. One pin tiny human at foot of front view. Revise the attached clay sheet. Keep the pose and hands. IMPORTANT replace beaks with distinctly canine wolf snouts with broad triangular dog nose pads and jowls. Both crowns must be equal height in ALL views, in true side view they overlap exactly. Reduce human to a barely visible 4 pixel speck (statue is 3000 feet tall). Leave white space at edges.
+
+## sentinel-head.png
+
+参考图（按输入顺序） sentinel-turnaround.png
+
+Landscape 1536x1024 3:2. Production orthographic 3D model sheet. Neutral mid-grey clay render on plain offwhite, even soft studio light, crisp occlusion, no hatching, no scenery, no lettering, no borders. Repeat the identical frozen sculpt with perfectly consistent geometry and proportions, all extremities within frame. Enlarge ONLY the double head and joined necks from this exact stone sculpture, no hands. Two large views side by side filling sheet. Left straight front of both heads showing V where two necks merge into one layered shoulder mantle. Right strict profile looking right, far head directly occluded. Match crown height, double band and vertical ribbing, deep eyes, long narrow wolf gargoyle muzzle and stern closed mouth exactly. Add hairline fractures, weathered chisel facets. Dignified menace.
+
+## shantak-sheet.png
+
+参考图（按输入顺序） 无
+
+Landscape 1536x1024 3:2. Production orthographic 3D model sheet. Neutral mid-grey clay render on plain offwhite, even soft studio light, crisp occlusion, no hatching, no scenery, no lettering, no borders. Repeat the identical frozen sculpt with perfectly consistent geometry and proportions, all extremities within frame. Four clean separated quadrants. Dreamlands Shantak, gigantic flight animal larger than elephant. Upper left exact left profile wings folded, upper right direct front wings folded, lower left dorsal top plan flying with both long bat wings spread wide horizontally nose up, lower right enlarged profile head detail. Unmistakable living horse head with elongated equine skull, soft nostrils, two pointed horse ears, closed lips, no horns, no beak. Arched scaly neck, heavy bird chest, exactly two powerful legs with eagle talons, short tapered tail. No arms. All scales instead of feathers. Wings are ribbed leathery bat membranes with frost crusting leading edges. No mane.
+
+## sentinels-range.png
+
+参考图（按输入顺序） ../../art-realms/K1-sentinels.png、sentinel-turnaround.png
+
+Full bleed dark fantasy coloured wood engraving as in first reference, same dense fine streams of tapered form-following coloured incisions carving light from near-black solid shadow. Two inks on black. No text, no border. In foreground one extremely small hooded cloaked traveller walking on foot leading a separate shaggy horned yak by rope for scale. Bone-grey fine cuts on rocks. Only clouds carry a faint cold sickly desaturated celadon phosphorescence, much less green than reference, absolutely no neon. Landscape 1536x1024. First sight from much farther back than reference across barren gravel desert. Great concave arc of black jagged onyx mountains thousands of feet high enclosing viewer, high at both edges and receding very far in centre. Swirling low mists cut across summits. Hide eight squatting sentinels of second reference inside the geology, 95% occluded by overlapping natural crags and cloud. Looks entirely like a natural mountain range at first. Only on second inspection a few adjacent twin conical ribbed peaks reveal themselves as paired mitres above two deeply shadowed wolf snouts, a single slope at left secretly a raised right palm formed by rock pinnacles. Avoid obvious statues, geometric regularity and repeated silhouettes. No birds.
+
+## sentinels-near.png
+
+参考图（按输入顺序） ../../art-realms/K1-sentinels.png、sentinel-turnaround.png、shantak-sheet.png
+
+Full bleed dark fantasy coloured wood engraving as in first reference, same dense fine streams of tapered form-following coloured incisions carving light from near-black solid shadow. Two inks on black. No text, no border. In foreground one extremely small hooded cloaked traveller walking on foot leading a separate shaggy horned yak by rope for scale. Bone-grey fine cuts on rocks. Only clouds carry a faint cold sickly desaturated celadon phosphorescence, much less green than reference, absolutely no neon. VERTICAL portrait 1024x1536. Ground level at the very foot of ONE sentinel looking steeply upwards, monumental crushing scale. First reference print style, second sculpture for anatomy only, third animal anatomy. A black onyx mountain thousands of feet tall secretly one squatting ghoul, almost submerged in broken stratified cliffs and talus. Two side by side long wolf heads dimly visible high above. Tips of BOTH ribbed conical mitres and raised right palm (image left) vanish inside luminous swirling banks of cloud crossing in front of them. Exactly THREE huge flying Shantaks rising diagonally out of the shadowed ravine of its lap toward viewer, different distances and wing beats, nearest spans a third of frame. Each larger than elephant, unmistakable horse head and ears on curved scaly neck, frosted bat wings, bird talons. Tiny traveller and yak at bottom.
+
+## giant-quarry.png
+
+参考图（按输入顺序） ../../art-realms/K1-sentinels.png
+
+Full bleed dark fantasy coloured wood engraving as in first reference, same dense fine streams of tapered form-following coloured incisions carving light from near-black solid shadow. Two inks on black. No text, no border. In foreground one extremely small hooded cloaked traveller walking on foot leading a separate shaggy horned yak by rope for scale. Landscape 1536x1024. Use reference for print technique ONLY. Replace green completely with cold grey violet twilight and sparse dull gold cuts. Looking steeply down from a narrow perilous ledge between sheer black banded onyx cliffs into an impossibly vast empty quarry of giants. Monstrous rectangular gouge, concave enclosing walls with individual square chisel scars yards wide, broad offset rectangular terraces plunging into bottomless pitch black. Jagged rim in upper fifth, huge identifiable ravens soaring above it. No statues, buildings, machinery, trees or water.

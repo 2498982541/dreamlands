@@ -1,0 +1,15 @@
+.env*
+!.env.example
+*.key
+*.pem
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.log
+# 译文与地图有版权，只留本地
+/reference
+concept/**/*.png
+build/
+content/models/**/*.glb
+content/masters/

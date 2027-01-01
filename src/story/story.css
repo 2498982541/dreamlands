@@ -1,0 +1,6 @@
+#card {position:fixed; inset:0; z-index:20; visibility:visible; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; background:#05080a; color:#fff3d4; font:2.6vh/1.6 Book,Song,Extra; user-select:none}
+#card b {font-weight:400; color:#edcd8a; letter-spacing:.3em; padding-left:.3em}
+#card h2 {font-weight:400; font-size:6.6vh; letter-spacing:.2em; padding-left:.2em; margin:1.4vh 0 3.6vh}
+#card:lang(en) h2 {letter-spacing:.05em; padding-left:.05em; font-size:7.2vh}
+#card p {margin:0; max-width:min(112vh,82vw); font-size:3.1vh; letter-spacing:.06em; text-wrap:balance}
+#card:lang(en) p {font-size:3.5vh; letter-spacing:.015em}

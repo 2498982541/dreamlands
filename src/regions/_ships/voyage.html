@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head>
+  <style>body { margin:0 } canvas { display:block }</style>
+</head>
+<body>
+<canvas></canvas><output hidden></output>
+<script>
+// The render node has no gamepads. Start on the benchmark path so the UI
+// doesn't take input while a station is being photographed.
+window.__BENCHMARK__={
+  version:1,seed:'voyage',samples:[],
+  settings:{language:'zh',narration:{voice:true,text:true,automatic:true},travel:{free:false},quality:'high'},
+  start:{frame:'threshold',position:[0,0,0],hours:8,travel:{mode:'walk',yaw:0,pitch:0,facing:0,vehicle:-1,harbour:''}}
+}
+</script>
+<script type="module" src="/src/main.ts"></script>
+</body></html>

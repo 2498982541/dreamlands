@@ -1,0 +1,1735 @@
+[
+  {
+    "id": "celephais-arrival",
+    "owner": "celephais",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "harbour-approach"
+    },
+    "lines": [
+      {
+        "en": "Swiftly there came into sight the glittering minarets of that fabulous town,",
+        "zh": "转眼间，那座传奇之城闪烁的尖塔便映入眼帘，"
+      },
+      {
+        "en": "and the untarnished marble walls with their bronze statues, and the great stone bridge where Naraxa joins the sea.",
+        "zh": "还有不染岁月的大理石城墙与墙头的青铜雕像，以及纳拉克萨河入海处那座宏伟的石桥。"
+      }
+    ]
+  },
+  {
+    "id": "celephais-gate",
+    "owner": "celephais",
+    "source": "celephais",
+    "tone": "warm",
+    "trigger": {
+      "on": "enter",
+      "radius": 60,
+      "anchor": "bronze-gate-street"
+    },
+    "lines": [
+      {
+        "en": "When he entered the city, past the bronze gates and over the onyx pavements, the merchants and camel-drivers greeted him as if he had never been away;",
+        "zh": "他穿过青铜城门，踏着缟玛瑙铺就的街道走进城里，商人和赶骆驼的人都向他问候，仿佛他从未离开。"
+      },
+      {
+        "en": "and it was the same at the turquoise temple of Nath-Horthath, where the orchid-wreathed priests told him that there is no time in Ooth-Nargai, but only perpetual youth.",
+        "zh": "纳斯-霍尔萨斯的绿松石神殿里也是如此，戴着兰花花环的祭司告诉他：欧斯-纳尔盖没有时间，只有永恒的青春。"
+      }
+    ]
+  },
+  {
+    "id": "celephais-aran",
+    "owner": "celephais",
+    "source": "celephais",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "seaward-wall"
+    },
+    "lines": [
+      {
+        "en": "And he gazed also upon Mount Aran rising regally from the shore,",
+        "zh": "他也凝望着阿阑山。那山从海岸巍然升起，"
+      },
+      {
+        "en": "its lower slopes green with swaying trees and its white summit touching the sky.",
+        "zh": "低处的山坡绿树摇曳，雪白的峰顶直抵天穹。"
+      }
+    ]
+  },
+  {
+    "id": "sea-meets-sky",
+    "owner": "route:celephais-serannian",
+    "source": "celephais",
+    "tone": "warm",
+    "trigger": {
+      "on": "route",
+      "at": 0.55
+    },
+    "lines": [
+      {
+        "en": "Here the galley paused not at all, but floated easily in the blue of the sky among fleecy clouds tinted with rose.",
+        "zh": "桨帆船在这里一刻也没有停留，就这样轻轻浮入湛蓝的天空，行在染着玫瑰色的絮云之间。"
+      },
+      {
+        "en": "And far beneath the keel Kuranes could see strange lands and rivers and cities of surpassing beauty,",
+        "zh": "在龙骨之下极远的地方，库拉尼斯望见陌生的土地、河流，还有美得无与伦比的城市，"
+      },
+      {
+        "en": "spread indolently in the sunshine which seemed never to lessen or disappear.",
+        "zh": "慵懒地铺展在阳光里，那阳光仿佛永不减弱，也永不消逝。"
+      }
+    ]
+  },
+  {
+    "id": "giants-quarry",
+    "owner": "giant-quarry",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "quarry-rim"
+    },
+    "lines": [
+      {
+        "en": "Far back into the solid precipice ran that Cyclopean gouge, and deep down within earth’s bowels its lower delvings yawned.",
+        "zh": "那道巨大得骇人的凿痕深深没入坚实的峭壁，下层的坑道在大地深腹里张着口。"
+      },
+      {
+        "en": "It was no quarry of man, and the concave sides were scarred with great squares yards wide which told of the size of the blocks once hewn by nameless hands and chisels.",
+        "zh": "这不是人类的采石场。凹陷的石壁上布满几码见方的巨大方痕，诉说着无名的手与凿子曾从这里取走多大的石块。"
+      },
+      {
+        "en": "High over its jagged rim huge ravens flapped and croaked, and vague whirrings in the unseen depths told of bats or urhags or less mentionable presences haunting the endless blackness.",
+        "zh": "参差的坑沿上空，巨鸦拍翅哀鸣；看不见的深处传来隐约的振翅声，也许是蝙蝠，也许是鄂赫格，也许是更不可言说的东西，出没于无尽的黑暗。"
+      }
+    ]
+  },
+  {
+    "id": "sentinels-revealed",
+    "owner": "sentinels",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "sentinel-reveal"
+    },
+    "lines": [
+      {
+        "en": "But now those hills were hills no more, for some hand greater than man’s had touched them.",
+        "zh": "可如今那些山已不再是山，因为有一只比凡人之手更伟大的手触碰过它们。"
+      },
+      {
+        "en": "Silent they squatted there atop the world like wolves or ghouls, crowned with clouds and mists and guarding the secrets of the north forever.",
+        "zh": "它们沉默地蹲踞在世界之巅，如狼，如食尸鬼，头戴云雾，永远守着北方的秘密。"
+      },
+      {
+        "en": "All in a great half circle they squatted, those dog-like mountains carven into monstrous watching statues,",
+        "zh": "它们围成巨大的半圆蹲伏着，那些似犬的群山，被雕成了一尊尊可怖的、凝望着的巨像；"
+      },
+      {
+        "en": "and their right hands were raised in menace against mankind.",
+        "zh": "它们的右手高高举起，威吓着人类。"
+      }
+    ]
+  },
+  {
+    "id": "cavern-phantasms",
+    "owner": "cavern-flame",
+    "source": "celephais",
+    "tone": "warm",
+    "trigger": {
+      "on": "enter",
+      "radius": 40,
+      "anchor": "pillar-of-flame"
+    },
+    "lines": [
+      {
+        "en": "But some of us awake in the night with strange phantasms of enchanted hills and gardens, of fountains that sing in the sun,",
+        "zh": "可我们当中有些人会在夜里醒来，眼前浮着奇异的幻影：迷魅的山丘与花园，在阳光里歌唱的喷泉，"
+      },
+      {
+        "en": "of golden cliffs overhanging murmuring seas, of plains that stretch down to sleeping cities of bronze and stone,",
+        "zh": "俯临低语之海的金色悬崖，一路铺向沉睡的青铜与石头之城的平原，"
+      },
+      {
+        "en": "and of shadowy companies of heroes that ride caparisoned white horses along the edges of thick forests;",
+        "zh": "还有影影绰绰的英雄行列，骑着盛装的白马，沿密林的边缘前行。"
+      },
+      {
+        "en": "and then we know that we have looked back through the ivory gates into that world of wonder which was ours before we were wise and unhappy.",
+        "zh": "于是我们知道，自己曾透过象牙之门回望那个奇妙的世界。在我们变得世故而不快乐之前，它原是属于我们的。"
+      }
+    ]
+  },
+  {
+    "id": "wood-tunnels",
+    "owner": "enchanted-wood",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 40,
+      "anchor": "oak-tunnel"
+    },
+    "lines": [
+      {
+        "en": "In the tunnels of that twisted wood, whose low prodigious oaks twine groping boughs and shine dim with the phosphorescence of strange fungi,",
+        "zh": "在那片盘曲森林的隧道里，低矮而巨大的橡树交缠着摸索般的枝干，被奇异菌类的磷光幽幽照亮，"
+      },
+      {
+        "en": "dwell the furtive and secretive zoogs; who know many obscure secrets of the dream-world and a few of the waking world,",
+        "zh": "这里住着行踪诡秘的祖各。它们知道梦境里许多隐晦的秘密，也知道清醒世界的几桩，"
+      },
+      {
+        "en": "since the wood at two places touches the lands of men, though it would be disastrous to say where.",
+        "zh": "因为这片森林有两处与人类的土地相接，至于在哪里，说出来便是灾祸。"
+      }
+    ]
+  },
+  {
+    "id": "wood-iron-ring",
+    "owner": "enchanted-wood",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "iron-ring-slab"
+    },
+    "lines": [
+      {
+        "en": "the zoogs do not pause near that expansive slab with its huge ring;",
+        "zh": "祖各从不在那块宽阔的、带着巨环的石板近旁停留，"
+      },
+      {
+        "en": "for they realise that all which is forgotten need not necessarily be dead,",
+        "zh": "因为它们明白，被遗忘的东西未必都已死去，"
+      },
+      {
+        "en": "and they would not like to see the slab rise slowly and deliberately.",
+        "zh": "它们不愿看见那石板缓慢地、从容不迫地抬起来。"
+      }
+    ]
+  },
+  {
+    "id": "ulthar-streets",
+    "owner": "ulthar",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "enter",
+      "radius": 60,
+      "anchor": "cobbled-street"
+    },
+    "lines": [
+      {
+        "en": "Very pleasant were the suburbs of Ulthar, with their little green cottages and neatly fenced farms;",
+        "zh": "乌撒的城郊十分宜人，有绿色的小村舍和篱笆齐整的农庄；"
+      },
+      {
+        "en": "and still pleasanter was the quaint town itself, with its old peaked roofs and overhanging upper stories",
+        "zh": "而古雅的城镇本身更加可爱：老旧的尖屋顶，向外探出的楼层，"
+      },
+      {
+        "en": "and numberless chimney-pots and narrow hill streets where one can see old cobbles whenever the graceful cats afford space enough.",
+        "zh": "数不清的烟囱管，还有狭窄的坡巷——只要那些优雅的猫肯让出些地方，就能看见古老的鹅卵石。"
+      }
+    ]
+  },
+  {
+    "id": "ulthar-dusk",
+    "owner": "ulthar",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "inn-balcony-dusk"
+    },
+    "lines": [
+      {
+        "en": "Then twilight fell, and the pink walls of the plastered gables turned violet and mystic,",
+        "zh": "随后暮色降临，山墙上粉红的灰泥化作一片神秘的紫，"
+      },
+      {
+        "en": "and little yellow lights floated up one by one from old lattice windows.",
+        "zh": "一盏盏小小的黄灯从古老的格子窗里浮现。"
+      },
+      {
+        "en": "And sweet bells pealed in the temple tower above, and the first star winked softly above the meadows across the Skai.",
+        "zh": "上方神庙的塔楼里钟声悠扬，第一颗星在斯凯河对岸的草地上空轻轻眨动。"
+      }
+    ]
+  },
+  {
+    "id": "skai-road",
+    "owner": "ulthar",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "enter",
+      "radius": 80,
+      "anchor": "skai-road"
+    },
+    "lines": [
+      {
+        "en": "And for six days they rode with tinkling bells on the smooth road beside the Skai;",
+        "zh": "一连六天，他们伴着叮当的铃声，走在斯凯河边平坦的大路上；"
+      },
+      {
+        "en": "stopping some nights at the inns of little quaint fishing towns,",
+        "zh": "有几夜投宿在古雅小渔镇的客栈，"
+      },
+      {
+        "en": "and on other nights camping under the stars while snatches of boatmen’s songs came from the placid river.",
+        "zh": "另几夜露宿星空下，静静的河上飘来船夫断续的歌声。"
+      }
+    ]
+  },
+  {
+    "id": "skai-plain",
+    "owner": "nir",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "fields"
+    },
+    "lines": [
+      {
+        "en": "Over fertile plains rolling down to the Skai he saw the smoke of cottage chimneys,",
+        "zh": "越过向斯凯河起伏而下的沃野，他看见农舍烟囱升起的炊烟，"
+      },
+      {
+        "en": "and on every hand were the hedges and ploughed fields and thatched roofs of a peaceful land.",
+        "zh": "四下里尽是树篱、犁过的田地和茅草屋顶，一片安宁的土地。"
+      }
+    ]
+  },
+  {
+    "id": "thurai-tears",
+    "owner": "mt-thurai",
+    "source": "other-gods",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "white-capped-peak"
+    },
+    "lines": [
+      {
+        "en": "Sometimes when earth’s gods are homesick they visit in the still night the peaks where once they dwelt,",
+        "zh": "有时，大地诸神思念故居，便在静夜里重访他们住过的群峰，"
+      },
+      {
+        "en": "and weep softly as they try to play in the olden way on remembered slopes.",
+        "zh": "想在记忆中的山坡上像从前那样嬉戏，却轻轻地哭了。"
+      },
+      {
+        "en": "Men have felt the tears of the gods on white-capped Thurai, though they have thought it rain;",
+        "zh": "在白雪覆顶的苏莱山上，人们曾感到诸神的泪水，却只当是雨；"
+      },
+      {
+        "en": "and have heard the sighs of the gods in the plaintive dawn-winds of Lerion.",
+        "zh": "在雷利昂山哀怨的晨风里，也曾听见诸神的叹息。"
+      }
+    ]
+  },
+  {
+    "id": "hatheg-kla-mists",
+    "owner": "hatheg-kla",
+    "source": "other-gods",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 150,
+      "anchor": "base"
+    },
+    "lines": [
+      {
+        "en": "Hatheg-Kla is far in the stony desert beyond Hatheg, for which it is named,",
+        "zh": "哈提格-科拉远在哈提格以外的砾石荒漠中，因哈提格得名，"
+      },
+      {
+        "en": "and rises like a rock statue in a silent temple.",
+        "zh": "它拔地而起，像寂静神殿中的一尊石像。"
+      },
+      {
+        "en": "Around its peak the mists play always mournfully, for mists are the memories of the gods,",
+        "zh": "雾总在峰顶哀伤地萦绕，因为雾就是诸神的回忆，"
+      },
+      {
+        "en": "and the gods loved Hatheg-Kla when they dwelt upon it in the old days.",
+        "zh": "而在往昔居住于此的日子里，诸神深爱着哈提格-科拉。"
+      }
+    ]
+  },
+  {
+    "id": "hatheg-kla-cloudships",
+    "owner": "hatheg-kla",
+    "source": "other-gods",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "memories"
+    },
+    "lines": [
+      {
+        "en": "Often the gods of earth visit Hatheg-Kla in their ships of cloud, casting pale vapours over the slopes as they dance reminiscently on the summit under a clear moon.",
+        "zh": "大地诸神常乘云船重访哈提格-科拉，在明月下的峰顶追忆往昔、翩然起舞，把苍白的雾气洒满山坡。"
+      },
+      {
+        "en": "The villagers of Hatheg say it is ill to climb Hatheg-Kla at any time,",
+        "zh": "哈提格的村民说，无论何时攀登哈提格-科拉都是不祥的，"
+      },
+      {
+        "en": "and deadly to climb it by night when pale vapours hide the summit and the moon;",
+        "zh": "而当苍白的雾气遮住峰顶与月亮，夜里登山便是死路。"
+      }
+    ]
+  },
+  {
+    "id": "dylath-basalt",
+    "owner": "dylath-leen",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "gate"
+    },
+    "lines": [
+      {
+        "en": "Dylath-Leen with its thin angular towers looks in the distance like a bit of the Giants’ Causeway,",
+        "zh": "狄拉斯-琳那些细瘦而棱角分明的高塔，远远望去像巨人堤的一角，"
+      },
+      {
+        "en": "and its streets are dark and uninviting.",
+        "zh": "街道阴暗，令人不愿踏足。"
+      },
+      {
+        "en": "There are many dismal sea-taverns near the myriad wharves,",
+        "zh": "无数码头旁开着许多阴沉的海员酒馆，"
+      },
+      {
+        "en": "and all the town is thronged with the strange seamen of every land on earth and of a few which are said to be not on earth.",
+        "zh": "全城挤满异乡水手，来自大地各邦，也来自几处据说并不在大地之上的地方。"
+      }
+    ]
+  },
+  {
+    "id": "dylath-galley",
+    "owner": "dylath-leen",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "quay"
+    },
+    "lines": [
+      {
+        "en": "Then the black galley slipped into the harbour past the basalt mole and the tall lighthouse, silent and alien,",
+        "zh": "这时，黑色桨帆船滑过玄武岩防波堤和高大的灯塔，驶进港口，寂静而陌生，"
+      },
+      {
+        "en": "and with a strange stench that the south wind drove into the town.",
+        "zh": "南风把一股怪异的恶臭送进城中。"
+      }
+    ]
+  },
+  {
+    "id": "sunken-temple",
+    "owner": "sunken-city",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "moonlit-water"
+    },
+    "lines": [
+      {
+        "en": "That night the moon was very bright, and one could see a great way down in the water.",
+        "zh": "那一夜月色极明，目光能探入水下很深的地方。"
+      },
+      {
+        "en": "There was so little wind that the ship could not move much, and the ocean was very calm.",
+        "zh": "风微弱得几乎推不动船，海面十分平静。"
+      },
+      {
+        "en": "Looking over the rail Carter saw many fathoms deep the dome of a great temple,",
+        "zh": "卡特凭舷下望，看见水下数寻深处有一座大神庙的穹顶，"
+      },
+      {
+        "en": "and in front of it an avenue of unnatural sphinxes leading to what was once a public square.",
+        "zh": "殿前一条大道，两旁是形貌怪异的狮身人面像，通向昔日的广场。"
+      }
+    ]
+  },
+  {
+    "id": "sunken-streets",
+    "owner": "sunken-city",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 80,
+      "anchor": "sunken-hills"
+    },
+    "lines": [
+      {
+        "en": "As the ship drifted on a little the floor of the ocean rose in hills,",
+        "zh": "船又向前漂了一些，海底隆起成丘，"
+      },
+      {
+        "en": "and one could clearly mark the lines of ancient climbing streets",
+        "zh": "清楚可辨古老坡巷蜿蜒向上的线条，"
+      },
+      {
+        "en": "and the washed-down walls of myriad little houses.",
+        "zh": "还有无数小屋被海水冲塌的墙垣。"
+      }
+    ]
+  },
+  {
+    "id": "baharna-lights",
+    "owner": "baharna",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "between-stars"
+    },
+    "lines": [
+      {
+        "en": "As the ship drew into the harbour at evening the twin beacons Thon and Thal gleamed a welcome,",
+        "zh": "傍晚船驶入港湾，索恩与索尔两座灯塔亮起迎客的光；"
+      },
+      {
+        "en": "and in all the million windows of Baharna’s terraces mellow lights peeped out quietly and gradually as the stars peep out overhead in the dusk,",
+        "zh": "巴哈那层层梯台的百万扇窗里，柔和的灯火悄然渐次探出，一如暮色中头顶的星辰，"
+      },
+      {
+        "en": "till that steep and climbing seaport became a glittering constellation hung between the stars of heaven and the reflections of those stars in the still harbour.",
+        "zh": "直到这座依山攀升的陡峭海港化作一片璀璨星座，悬在天上群星与静港中的星影之间。"
+      }
+    ]
+  },
+  {
+    "id": "yath-ruins-morning",
+    "owner": "yath-ruins",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 60,
+      "anchor": "temple"
+    },
+    "lines": [
+      {
+        "en": "The sun had just come up over the great slope whereon leagues of primal brick foundations",
+        "zh": "太阳刚刚升上那面巨大的山坡，坡上绵延着数里太古砖基，"
+      },
+      {
+        "en": "and worn walls and occasional cracked pillars and pedestals stretched down desolate to the shore of Yath",
+        "zh": "连同残旧的墙垣、零星开裂的石柱与柱座，荒凉地一直铺到亚斯湖岸。"
+      }
+    ]
+  },
+  {
+    "id": "ngranek-face",
+    "owner": "ngranek",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "likeness"
+    },
+    "lines": [
+      {
+        "en": "Stern and terrible shone that face that the sunset lit with fire.",
+        "zh": "那张脸在落日点燃的火光里闪耀，森严而可怖。"
+      },
+      {
+        "en": "How vast it was no mind can ever measure, but Carter knew at once that man could never have fashioned it.",
+        "zh": "它究竟有多么巨大，非人心所能度量；但卡特立刻明白，那绝不可能出自人类之手。"
+      },
+      {
+        "en": "It was a god chiselled by the hands of the gods, and it looked down haughty and majestic upon the seeker.",
+        "zh": "那是诸神亲手凿出的一尊神，它高傲而威严地俯视着这位寻访者。"
+      }
+    ]
+  },
+  {
+    "id": "thok-peaks",
+    "owner": "thok",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "grey-pinnacles"
+    },
+    "lines": [
+      {
+        "en": "At last far below him he saw faint lines of grey and ominous pinnacles which he knew must be the fabled Peaks of Thok.",
+        "zh": "终于，他看见下方极远处有几线灰暗不祥的尖峰，知道那必是传说中的撒克山峰。"
+      },
+      {
+        "en": "Awful and sinister they stand in the haunted dusk of sunless and eternal depths;",
+        "zh": "它们森然立在不见天日的永恒深渊，立在鬼气弥漫的昏暗里；"
+      },
+      {
+        "en": "higher than man may reckon, and guarding terrible valleys where the bholes crawl and burrow nastily.",
+        "zh": "高得非人所能估量，守着可怕的山谷，巨蠕虫就在谷中爬行钻掘。"
+      }
+    ]
+  },
+  {
+    "id": "pnath-bones",
+    "owner": "pnath",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 40,
+      "anchor": "bone-floor"
+    },
+    "lines": [
+      {
+        "en": "Bholes are known only by dim rumour, from the rustling they make amongst mountains of bones",
+        "zh": "人们只凭隐约的传闻知道巨蠕虫：它们在如山的骨堆间沙沙作响，"
+      },
+      {
+        "en": "and the slimy touch they have when they wriggle past one.",
+        "zh": "扭动着擦过人身时，触感黏滑。"
+      },
+      {
+        "en": "They cannot be seen because they creep only in the dark.",
+        "zh": "没有人能看见它们，因为它们只在黑暗里爬行。"
+      }
+    ]
+  },
+  {
+    "id": "gug-towers",
+    "owner": "gug-city",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "round-towers"
+    },
+    "lines": [
+      {
+        "en": "On the right of the hole out of which they wriggled, and seen through aisles of monoliths,",
+        "zh": "在他们钻出的洞口右侧，透过一道道独石夹成的长廊望去，"
+      },
+      {
+        "en": "was a stupendous vista of Cyclopean round towers mounting up illimitable into the grey air of inner earth.",
+        "zh": "是一幅骇人的景象：巨石垒成的圆塔无穷无尽，耸入地底灰蒙蒙的空气里。"
+      },
+      {
+        "en": "This was the great city of the gugs, whose doorways are thirty feet high.",
+        "zh": "这就是古革巨人的大城，门洞高达三十英尺。"
+      }
+    ]
+  },
+  {
+    "id": "oukranos-haze",
+    "owner": "oukranos",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "enter",
+      "radius": 80,
+      "anchor": "river-garden"
+    },
+    "lines": [
+      {
+        "en": "A blessed haze lies upon all this region, wherein is held a little more of the sunlight than other places hold,",
+        "zh": "一层蒙福的薄霭笼罩着整片地方，里面蓄着比别处多一点的阳光，"
+      },
+      {
+        "en": "and a little more of the summer’s humming music of birds and bees;",
+        "zh": "也多一点夏日里鸟与蜂嗡鸣的乐声；"
+      },
+      {
+        "en": "so that men walk through it as through a faery place, and feel greater joy and wonder than they ever afterward remember.",
+        "zh": "人们走在其间，如行仙境，所感到的欢喜与惊奇，胜过日后所能记起的一切。"
+      }
+    ]
+  },
+  {
+    "id": "kiran-temple",
+    "owner": "kiran",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "jasper-temple"
+    },
+    "lines": [
+      {
+        "en": "All of jasper is that temple, and covering an acre of ground with its walls and courts,",
+        "zh": "那座神殿通体由碧玉砌成，墙垣与庭院占地一英亩，"
+      },
+      {
+        "en": "its seven pinnacled towers, and its inner shrine where the river enters through hidden channels",
+        "zh": "上有七座尖顶的塔楼，内殿里有河水经暗渠流入，"
+      },
+      {
+        "en": "and the god sings softly in the night.",
+        "zh": "神便在夜里轻声歌唱。"
+      }
+    ]
+  },
+  {
+    "id": "thran-walls",
+    "owner": "thran",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "thousand-spires"
+    },
+    "lines": [
+      {
+        "en": "Lofty beyond belief are the alabaster walls of that incredible city,",
+        "zh": "那座不可思议之城的雪花石墙高得令人难以置信，"
+      },
+      {
+        "en": "sloping inward toward the top and wrought in one solid piece by what means no man knows,",
+        "zh": "自下而上向内倾斜，浑然一体，无人知晓是如何造成，"
+      },
+      {
+        "en": "for they are more ancient than memory.",
+        "zh": "因为它们比记忆更古老。"
+      }
+    ]
+  },
+  {
+    "id": "kled-ivory",
+    "owner": "kled",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 100,
+      "anchor": "jungle-bank"
+    },
+    "lines": [
+      {
+        "en": "in those tropic tangles sleep wondrous palaces of ivory, lone and unbroken,",
+        "zh": "在那些热带的密莽深处，沉睡着奇妙的象牙宫殿，孤寂而完好，"
+      },
+      {
+        "en": "where once dwelt fabulous monarchs of a land whose name is forgotten.",
+        "zh": "那里曾住着传奇的君王，他们的国度连名字都已被遗忘。"
+      },
+      {
+        "en": "Spells of the Elder Ones keep those places unharmed and undecayed,",
+        "zh": "旧神的咒语使那些地方不受损毁，也不朽坏，"
+      },
+      {
+        "en": "for it is written that there may one day be need of them again;",
+        "zh": "因为书中记载，有朝一日，世间或许还会需要它们。"
+      }
+    ]
+  },
+  {
+    "id": "hlanith-gables",
+    "owner": "hlanith",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "enter",
+      "radius": 60,
+      "anchor": "oak-wharf"
+    },
+    "lines": [
+      {
+        "en": "Here the walls are of rugged granite, and the houses peakedly fantastic with beamed and plastered gables.",
+        "zh": "这里的城墙是粗粝的花岗岩，房屋尖耸奇巧，山墙上横着木梁、抹着灰泥。"
+      },
+      {
+        "en": "The men of Hlanith are more like those of the waking world than any others in dreamland;",
+        "zh": "在整个幻梦境里，海兰里斯人最像清醒世界的人；"
+      },
+      {
+        "en": "so that the city is not sought except for barter, but is prized for the solid work of its artisans.",
+        "zh": "因此除了做买卖，没有人特意来访，但城中工匠扎实的手艺备受珍视。"
+      }
+    ]
+  },
+  {
+    "id": "kuranes-england",
+    "owner": "tanarian-hills",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "gothic-manor"
+    },
+    "lines": [
+      {
+        "en": "meadows roll gracefully up from the sea-cliffs to the foot of the Tanarian Hills.",
+        "zh": "草地从海崖柔缓地起伏而上，直到塔纳利亚丘陵脚下。"
+      },
+      {
+        "en": "There he dwelt in a grey Gothic manor-house of stone looking on the sea,",
+        "zh": "他就住在那里一座面海的哥特式灰石庄园里，"
+      },
+      {
+        "en": "and tried to think it was ancient Trevor Towers,",
+        "zh": "努力让自己相信，这就是古老的特雷弗塔楼。"
+      }
+    ]
+  },
+  {
+    "id": "serannian-noon",
+    "owner": "serannian",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "cloud-city-bearing"
+    },
+    "lines": [
+      {
+        "en": "By noon there was nothing in sight save the gentle blue of the Cerenerian Sea,",
+        "zh": "到了正午，视野里只剩瑟瑞利安海柔和的蓝，"
+      },
+      {
+        "en": "with one painted galley afar off bound for that cloud-hung realm of Serannian where the sea meets the sky.",
+        "zh": "远处一艘彩绘桨帆船，正驶向海天相接处、悬于云间的塞拉尼安。"
+      }
+    ]
+  },
+  {
+    "id": "zar-terraces",
+    "owner": "zar",
+    "source": "white-ship",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "green-terraces"
+    },
+    "lines": [
+      {
+        "en": "And when the day dawned, rosy and effulgent, I beheld the green shore of far lands, bright and beautiful, and to me unknown.",
+        "zh": "天亮时，朝霞绯红灿烂，我望见远方陆地的绿色海岸，明丽动人，是我从未见过的地方。"
+      },
+      {
+        "en": "Up from the sea rose lordly terraces of verdure, tree-studded,",
+        "zh": "苍翠的层层台地自海中升起，气象堂皇，林木星罗，"
+      },
+      {
+        "en": "and shewing here and there the gleaming white roofs and colonnades of strange temples.",
+        "zh": "其间不时露出奇异神庙洁白发亮的屋顶与柱廊。"
+      }
+    ]
+  },
+  {
+    "id": "thalarion-spires",
+    "owner": "thalarion",
+    "source": "white-ship",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "grey-walls"
+    },
+    "lines": [
+      {
+        "en": "Into the sky the spires of its temples reached, so that no man might behold their peaks;",
+        "zh": "它的神庙尖塔直插天际，无人能望见塔顶；"
+      },
+      {
+        "en": "and far back beyond the horizon stretched the grim, grey walls,",
+        "zh": "阴森的灰墙向后延伸，远远越过地平线，"
+      },
+      {
+        "en": "over which one might spy only a few roofs, weird and ominous, yet adorned with rich friezes and alluring sculptures.",
+        "zh": "墙头只窥得见几片屋顶，诡异而不祥，却饰着华丽的檐壁与诱人的雕像。"
+      }
+    ]
+  },
+  {
+    "id": "sonanyl-arch",
+    "owner": "sona-nyl",
+    "source": "white-ship",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "crystal-arch"
+    },
+    "lines": [
+      {
+        "en": "And it was by moonlight that we anchored at last in the harbour of Sona-Nyl,",
+        "zh": "就在月光下，我们终于在索纳-尼尔的港湾抛锚，"
+      },
+      {
+        "en": "which is guarded by twin headlands of crystal that rise from the sea and meet in a resplendent arch.",
+        "zh": "两座水晶海岬守护着这座港湾，它们从海中升起，在高处相接，成为一道辉煌的拱门。"
+      }
+    ]
+  },
+  {
+    "id": "pillars-mist",
+    "owner": "basalt-pillars",
+    "source": "white-ship",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "basalt-pillars"
+    },
+    "lines": [
+      {
+        "en": "we beheld the basalt pillars of the West. Shrouded in mist they were,",
+        "zh": "我们望见了西方玄武岩巨柱。它们裹在雾中，"
+      },
+      {
+        "en": "so that no man might peer beyond them or see their summits—which indeed some say reach even to the heavens.",
+        "zh": "无人能窥见柱后，也望不到柱顶——有人说它们直抵天穹。"
+      }
+    ]
+  },
+  {
+    "id": "worlds-edge",
+    "owner": "basalt-pillars",
+    "source": "white-ship",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "great-cataract"
+    },
+    "lines": [
+      {
+        "en": "Soon to our ears came the distant thunder of falling waters,",
+        "zh": "不久，远处瀑水轰鸣传入我们耳中，"
+      },
+      {
+        "en": "and to our eyes appeared on the far horizon ahead the titanic spray of a monstrous cataract,",
+        "zh": "前方遥远的地平线上，现出一道骇人巨瀑激起的滔天水雾，"
+      },
+      {
+        "en": "wherein the oceans of the world drop down to abysmal nothingness.",
+        "zh": "全世界的海洋在那里坠落，坠入深不见底的虚无。"
+      }
+    ]
+  },
+  {
+    "id": "aether-leap",
+    "owner": "outer-void",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "leap-into-void"
+    },
+    "lines": [
+      {
+        "en": "Then with a queer whistle and plunge the leap was taken,",
+        "zh": "随着一声怪异的呼啸，船身猛然一沉，跃了出去；"
+      },
+      {
+        "en": "and Carter felt the terrors of nightmare as earth fell away",
+        "zh": "大地向后坠落，卡特感到梦魇般的恐怖，"
+      },
+      {
+        "en": "and the great boat shot silent and comet-like into planetary space.",
+        "zh": "大船寂然无声，如彗星般射入行星之间的虚空。"
+      }
+    ]
+  },
+  {
+    "id": "moon-fungi-huts",
+    "owner": "moon-fungi",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 100,
+      "anchor": "fungus-fields"
+    },
+    "lines": [
+      {
+        "en": "When the ship rounded the edge, and sailed over those lands unseen by man,",
+        "zh": "船绕过月缘，航行在人类从未见过的土地上空时，"
+      },
+      {
+        "en": "there appeared in the queer landscape certain signs of life,",
+        "zh": "古怪的地貌间出现了某些生命的迹象，"
+      },
+      {
+        "en": "and Carter saw many low, broad, round cottages in fields of grotesque whitish fungi.",
+        "zh": "卡特看见许多低矮宽阔的圆形小屋，立在形状怪诞的惨白蕈田里。"
+      }
+    ]
+  },
+  {
+    "id": "moon-towers",
+    "owner": "moon-city",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "leaning-towers"
+    },
+    "lines": [
+      {
+        "en": "There presently rose ahead the jagged hills of a leprous-looking coast,",
+        "zh": "不久，前方升起一道形如癞疮的海岸，山丘嶙峋，"
+      },
+      {
+        "en": "and Carter saw the thick unpleasant grey towers of a city.",
+        "zh": "卡特看见一座城市粗笨可厌的灰塔。"
+      },
+      {
+        "en": "The way they leaned and bent, the manner in which they were clustered,",
+        "zh": "它们歪斜弯曲的样子，簇拥在一起的方式，"
+      },
+      {
+        "en": "and the fact that they had no windows at all, was very disturbing to the prisoner;",
+        "zh": "还有通体没有一扇窗，都令这个囚徒极为不安。"
+      }
+    ]
+  },
+  {
+    "id": "moon-earthrise",
+    "owner": "moon-fungi",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "earthrise"
+    },
+    "lines": [
+      {
+        "en": "The great shining disc of the earth, thirteen times greater than that of the moon as we see it,",
+        "zh": "地球那巨大明亮的圆盘，比我们眼中的月亮大十三倍，"
+      },
+      {
+        "en": "had risen with floods of weird light over the lunar landscape;",
+        "zh": "已经升起，奇异的光潮漫过月面；"
+      },
+      {
+        "en": "and across all those leagues of wild plateau and ragged crest there squatted one endless sea of cats in orderly array.",
+        "zh": "绵延无数里的荒原与嶙峋山脊上，蹲坐着一片无边无际的猫海，行列齐整。"
+      }
+    ]
+  },
+  {
+    "id": "mnar-still-lake",
+    "owner": "akurion",
+    "source": "doom-sarnath",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 100,
+      "anchor": "rock"
+    },
+    "lines": [
+      {
+        "en": "There is in the land of Mnar a vast still lake that is fed by no stream and out of which no stream flows.",
+        "zh": "米纳尔之地有一片辽阔的静湖，没有河流注入，也没有河流流出。"
+      },
+      {
+        "en": "Ten thousand years ago there stood by its shore the mighty city of Sarnath, but Sarnath stands there no more.",
+        "zh": "一万年前，湖畔矗立着雄伟的萨尔纳斯城，但萨尔纳斯如今已不在那里了。"
+      }
+    ]
+  },
+  {
+    "id": "ib-grey-city",
+    "owner": "ib",
+    "source": "doom-sarnath",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 60,
+      "anchor": "monoliths"
+    },
+    "lines": [
+      {
+        "en": "It is told that in the immemorial years when the world was young,",
+        "zh": "据说，在世界尚年轻的邈远年代，"
+      },
+      {
+        "en": "before ever the men of Sarnath came to the land of Mnar, another city stood beside the lake;",
+        "zh": "早在萨尔纳斯人来到米纳尔之前，湖边便已有另一座城："
+      },
+      {
+        "en": "the grey stone city of Ib, which was old as the lake itself,",
+        "zh": "灰色的石城伊伯，与这湖一样古老。"
+      }
+    ]
+  },
+  {
+    "id": "sarnath-gardens",
+    "owner": "sarnath",
+    "source": "doom-sarnath",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "thousandth-feast"
+    },
+    "lines": [
+      {
+        "en": "There ran little streams over bright pebbles, dividing meads of green and gardens of many hues,",
+        "zh": "小溪流过明亮的卵石，分隔开青青草地与缤纷花园，"
+      },
+      {
+        "en": "and spanned by a multitude of bridges.",
+        "zh": "溪上架着许许多多的桥。"
+      },
+      {
+        "en": "Many were the waterfalls in their courses, and many were the lilied lakelets into which they expanded.",
+        "zh": "流水沿途多有飞瀑，又漫成一汪汪开满睡莲的小湖。"
+      },
+      {
+        "en": "Over the streams and lakelets rode white swans,",
+        "zh": "溪流与小湖之上，白天鹅悠然浮游。"
+      }
+    ]
+  },
+  {
+    "id": "olathoe-first-sight",
+    "owner": "olathoe",
+    "source": "polaris",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "sarkis"
+    },
+    "lines": [
+      {
+        "en": "And it was under a horned waning moon that I saw the city for the first time.",
+        "zh": "我第一次看见那座城，是在一弯带角的残月之下。"
+      },
+      {
+        "en": "Still and somnolent did it lie, on a strange plateau in a hollow betwixt strange peaks.",
+        "zh": "它静静地、昏昏欲睡地卧着，在奇异的群峰之间，一片奇异的高原上。"
+      },
+      {
+        "en": "Of ghastly marble were its walls and its towers, its columns, domes, and pavements.",
+        "zh": "城墙与高塔、立柱、穹顶和路面，全是惨白的大理石。"
+      }
+    ]
+  },
+  {
+    "id": "olathoe-pole-star",
+    "owner": "olathoe",
+    "source": "polaris",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 60,
+      "anchor": "forum"
+    },
+    "lines": [
+      {
+        "en": "The air was warm and stirred not.",
+        "zh": "空气温暖，纹丝不动。"
+      },
+      {
+        "en": "And overhead, scarce ten degrees from the zenith, glowed that watching Pole Star.",
+        "zh": "头顶上，距天顶不到十度，那颗窥视着的北极星正幽幽发亮。"
+      },
+      {
+        "en": "Long did I gaze on the city, but the day came not.",
+        "zh": "我久久凝望那座城，白昼却始终不来。"
+      }
+    ]
+  },
+  {
+    "id": "banof-red-moon",
+    "owner": "banof",
+    "source": "polaris",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "vapours"
+    },
+    "lines": [
+      {
+        "en": "I beheld the horned waning moon, red and sinister,",
+        "zh": "我看见那弯带角的残月，殷红而不祥，"
+      },
+      {
+        "en": "quivering through the vapours that hovered over the distant valley of Banof.",
+        "zh": "隔着远方巴诺夫河谷上空飘浮的雾气颤动。"
+      },
+      {
+        "en": "And through an opening in the roof glittered the pale Pole Star, fluttering as if alive,",
+        "zh": "屋顶的开口处闪着苍白的北极星，扑闪着，像活物一般。"
+      }
+    ]
+  },
+  {
+    "id": "inganok-onyx",
+    "owner": "inganok",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "onyx-city"
+    },
+    "lines": [
+      {
+        "en": "Rare and curious did that archaic city rise above its walls and quays,",
+        "zh": "那座太古之城耸立在城墙与码头之上，珍异奇绝，"
+      },
+      {
+        "en": "all of delicate black with scrolls, flutings, and arabesques of inlaid gold.",
+        "zh": "通体是精致的黑色，遍布嵌金的涡卷、凹槽与藤纹。"
+      },
+      {
+        "en": "Tall and many-windowed were the houses, and carved on every side with flowers and patterns",
+        "zh": "房屋高耸多窗，四面雕满花朵与图案，"
+      },
+      {
+        "en": "whose dark symmetries dazzled the eye with a beauty more poignant than light.",
+        "zh": "那幽暗的对称比光亮更为动人，令人目眩。"
+      }
+    ]
+  },
+  {
+    "id": "inganok-bell",
+    "owner": "inganok",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 120,
+      "anchor": "temple-plaza"
+    },
+    "lines": [
+      {
+        "en": "At intervals the clang of a strange bell shivered over the onyx city,",
+        "zh": "每隔一阵，一声奇异的钟鸣便颤动着掠过这缟玛瑙之城，"
+      },
+      {
+        "en": "answered each time by a peal of mystic music made up of horns, viols, and chanting voices.",
+        "zh": "每一次都有号角、古提琴与吟唱的人声汇成神秘的乐声应答。"
+      }
+    ]
+  },
+  {
+    "id": "inganok-garden",
+    "owner": "inganok",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "enter",
+      "radius": 40,
+      "anchor": "palace-garden"
+    },
+    "lines": [
+      {
+        "en": "There it shimmered like a vision under that grey twilight sky,",
+        "zh": "花园在灰色的暮空下微微闪烁，如同幻象，"
+      },
+      {
+        "en": "with the domed and fretted magnificence of the palace ahead, and the fantastic silhouette of the distant impassable peaks on the right.",
+        "zh": "前方是穹顶簇拥、雕镂繁复的壮丽宫殿，右方是不可逾越的远峰奇诡的剪影。"
+      },
+      {
+        "en": "And ever the small birds and the fountains sang,",
+        "zh": "小鸟与喷泉一直在歌唱，"
+      },
+      {
+        "en": "while the perfume of rare blossoms spread like a veil over that incredible garden.",
+        "zh": "珍奇花朵的芬芳像一层轻纱，铺满这座不可思议的花园。"
+      }
+    ]
+  },
+  {
+    "id": "sentinels-walking",
+    "owner": "sentinels",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "sentinels-walking"
+    },
+    "lines": [
+      {
+        "en": "For the mammoth bobbing shape that overtopped the ridge was only a head—a mitred double head—and below it in terrible vastness loped the frightful swollen body that bore it;",
+        "zh": "因为那在山脊上方起伏的庞然之物，只是一颗头颅，一颗戴着高冠的双头；头颅下面，臃肿骇人的巨大躯体正迈着大步奔行。"
+      },
+      {
+        "en": "the mountain-high monstrosity that walked in stealth and silence;",
+        "zh": "那高如山岳的怪物，走得隐秘而无声。"
+      }
+    ]
+  },
+  {
+    "id": "leng-fires",
+    "owner": "leng",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "barren-plateau"
+    },
+    "lines": [
+      {
+        "en": "a grey barren plain whereon at great distances shone little feeble fires.",
+        "zh": "一片灰色的不毛之原，相隔极远处亮着几点微弱的火光。"
+      },
+      {
+        "en": "As they descended there appeared at intervals lone huts of granite and bleak stone villages",
+        "zh": "越往下，越能看见零星的花岗岩小屋和荒凉的石村，"
+      },
+      {
+        "en": "whose tiny windows glowed with pallid light.",
+        "zh": "细小的窗里透出惨淡的光。"
+      }
+    ]
+  },
+  {
+    "id": "leng-monastery",
+    "owner": "monastery",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "windowless-monastery"
+    },
+    "lines": [
+      {
+        "en": "There, all alone in the hush and the dusk and the cold,",
+        "zh": "就在那里，孤零零地立在寂静、昏暝与寒冷之中的，"
+      },
+      {
+        "en": "rose the uncouth stones of a squat windowless building, around which a circle of crude monoliths stood.",
+        "zh": "是一座低矮无窗的建筑，石块粗陋，四周环绕着一圈粗凿的独石。"
+      },
+      {
+        "en": "In all this arrangement there was nothing human,",
+        "zh": "这一切的布置，毫无人类的气息。"
+      }
+    ]
+  },
+  {
+    "id": "monastery-frescoes",
+    "owner": "monastery",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 15,
+      "anchor": "fresco-corridor"
+    },
+    "lines": [
+      {
+        "en": "On the walls of the corridors were painted frightful scenes older than history,",
+        "zh": "长廊的墙上绘着比历史更古老的可怖场景，"
+      },
+      {
+        "en": "and in a style unknown to the archaeologists of earth.",
+        "zh": "其画风为人间的考古学家所不知。"
+      },
+      {
+        "en": "After countless aeons their pigments were brilliant still,",
+        "zh": "历经无数纪元，颜料依然鲜亮。"
+      }
+    ]
+  },
+  {
+    "id": "sarkomand-avenue",
+    "owner": "sarkomand",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 60,
+      "anchor": "pillar-avenue"
+    },
+    "lines": [
+      {
+        "en": "Ahead stretched double rows of pillars, and the fragments and pedestals of pillars,",
+        "zh": "前方伸展着双排石柱，以及断柱与柱座，"
+      },
+      {
+        "en": "that spoke of a broad and bygone street;",
+        "zh": "诉说着一条早已消逝的宽阔大街；"
+      },
+      {
+        "en": "and from the urns and basins along the way he knew it had been a great street of gardens.",
+        "zh": "从沿途的石瓮与水盘，他知道这曾是一条遍布花园的通衢。"
+      }
+    ]
+  },
+  {
+    "id": "sarkomand-lions",
+    "owner": "sarkomand",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "twin-lions"
+    },
+    "lines": [
+      {
+        "en": "Far off at its end the pillars spread to mark a vast round plaza,",
+        "zh": "远在街道尽头，石柱向两旁展开，围出一座辽阔的圆形广场，"
+      },
+      {
+        "en": "and in that open circle there loomed gigantic under the lurid night clouds a pair of monstrous things.",
+        "zh": "在那片空旷的圆地里，一对骇人的东西在惨亮的夜云下巍然耸现。"
+      },
+      {
+        "en": "Huge winged lions of diorite they were, with blackness and shadow between them.",
+        "zh": "那是两尊带翼的闪长岩巨狮，中间只有漆黑与阴影。"
+      }
+    ]
+  },
+  {
+    "id": "nameless-rock-ledges",
+    "owner": "nameless-rock",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "jagged-rock"
+    },
+    "lines": [
+      {
+        "en": "The sides of the rock were very steep; but on ledges here and there could be seen",
+        "zh": "礁岩四壁极陡，但在各处岩架上可以看见"
+      },
+      {
+        "en": "the bulging walls of queer windowless dwellings, and the low railings guarding travelled high roads.",
+        "zh": "古怪无窗居所那鼓凸的墙壁，以及大道旁护路的矮栏。"
+      }
+    ]
+  },
+  {
+    "id": "eternal-night",
+    "owner": "kadath",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 2500,
+      "anchor": "nightfall"
+    },
+    "lines": [
+      {
+        "en": "That they were in a realm of eternal night he felt certain,",
+        "zh": "他确信，他们已身在一片永夜的国度，"
+      },
+      {
+        "en": "and he fancied that the constellations overhead had subtly emphasised their northward focus;",
+        "zh": "又恍惚觉得，头顶的群星正不知不觉地愈加朝北方聚拢；"
+      },
+      {
+        "en": "gathering themselves up as it were to cast the flying army into the void of the boreal pole,",
+        "zh": "仿佛要收拢起来，把这支飞行的大军抛进北极的虚空，"
+      },
+      {
+        "en": "as the folds of a bag are gathered up to cast out the last bits of substance therein.",
+        "zh": "就像人收紧袋子的褶皱，好抖出里面最后一点残渣。"
+      }
+    ]
+  },
+  {
+    "id": "kadath-mountain",
+    "owner": "kadath",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "kadath-approach"
+    },
+    "lines": [
+      {
+        "en": "No mountain known of man was that which loomed before them.",
+        "zh": "耸现在他们面前的，不是人类所知的任何一座山。"
+      },
+      {
+        "en": "The high clouds far below were but a fringe for its foothills.",
+        "zh": "脚下远处的高云，只是它山麓的一道流苏。"
+      },
+      {
+        "en": "The gasping dizziness of topmost air was but a girdle for its loins.",
+        "zh": "高空令人窒息眩晕的稀薄气层，只是它腰间的一条束带。"
+      },
+      {
+        "en": "Scornful and spectral climbed that bridge betwixt earth and heaven, black in eternal night,",
+        "zh": "它倨傲而幽冥地向上攀升，是大地与天空之间的桥梁，在永夜中一片漆黑。"
+      }
+    ]
+  },
+  {
+    "id": "kadath-castle",
+    "owner": "kadath",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "onyx-castle"
+    },
+    "lines": [
+      {
+        "en": "There were towers on that titan mountain-top; horrible domed towers in noxious and incalculable tiers and clusters",
+        "zh": "那巨山之巅有塔；可怖的穹顶高塔层层叠叠、簇簇丛丛，凶邪而不可胜数，"
+      },
+      {
+        "en": "beyond any dreamable workmanship of man;",
+        "zh": "超出人类在梦中所能想象的任何工艺；"
+      },
+      {
+        "en": "battlements and terraces of wonder and menace,",
+        "zh": "城垛与露台，既神奇又凶险。"
+      }
+    ]
+  },
+  {
+    "id": "kadath-empty-hall",
+    "owner": "kadath",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "seen",
+      "view": "empty-throne-room"
+    },
+    "lines": [
+      {
+        "en": "Save for that one tower room the onyx castle atop Kadath was dark, and the masters were not there.",
+        "zh": "除了那一间塔室，卡达斯顶上的缟玛瑙城堡一片黑暗，主人们并不在。"
+      },
+      {
+        "en": "Carter had come to unknown Kadath in the cold waste, but he had not found the gods.",
+        "zh": "卡特来到了冷寂荒原中无人知晓的卡达斯，却没有找到诸神。"
+      },
+      {
+        "en": "Yet still the lurid light glowed in that one tower room",
+        "zh": "唯有那惨亮的光仍在那间塔室里燃着，"
+      },
+      {
+        "en": "whose size was so little less than that of all outdoors,",
+        "zh": "那间塔室之大，几乎不亚于外面的整片天地。"
+      }
+    ]
+  },
+  {
+    "id": "kadath-herald",
+    "owner": "kadath",
+    "source": "dream-quest",
+    "tone": "herald",
+    "trigger": {
+      "on": "seen",
+      "view": "herald"
+    },
+    "lines": [
+      {
+        "en": "you have come to see the Great Ones whom it is unlawful for men to see.",
+        "zh": "你来，是要见诸神，而凡人本不许见他们。"
+      },
+      {
+        "en": "Watchers have spoken of this thing,",
+        "zh": "守望者已说起过此事，"
+      },
+      {
+        "en": "and the Other Gods have grunted as they rolled and tumbled mindlessly to the sound of thin flutes",
+        "zh": "外神也在尖细的笛声里蒙昧地翻滚颠仆，发出咕哝，"
+      },
+      {
+        "en": "in the black ultimate void where broods the daemon-sultan whose name no lips dare speak aloud.",
+        "zh": "就在那终极的黑暗虚空里；魔主盘踞其中，没有人敢高声说出他的名字。"
+      }
+    ]
+  },
+  {
+    "id": "kadath-arch-dreamer",
+    "owner": "kadath",
+    "source": "dream-quest",
+    "tone": "herald",
+    "trigger": {
+      "on": "seen",
+      "view": "herald"
+    },
+    "lines": [
+      {
+        "en": "Far away in a valley of your own childhood, Randolph Carter, play the heedless Great Ones.",
+        "zh": "远在你自己童年的一座山谷里，伦道夫·卡特，漫不经心的诸神正在嬉戏。"
+      },
+      {
+        "en": "You have dreamed too well, O wise arch-dreamer,",
+        "zh": "你梦得太好了，睿智的大梦者啊，"
+      },
+      {
+        "en": "for you have drawn dream’s gods away from the world of all men’s visions to that which is wholly yours;",
+        "zh": "竟把梦境的诸神从众人共有的幻象世界，引进了完全属于你的那一个。"
+      }
+    ]
+  },
+  {
+    "id": "kadath-farewell",
+    "owner": "route:kadath",
+    "source": "dream-quest",
+    "tone": "herald",
+    "trigger": {
+      "on": "route",
+      "at": 0.02
+    },
+    "lines": [
+      {
+        "en": "Send back earth’s gods to their haunts on unknown Kadath,",
+        "zh": "把大地诸神送回无人知晓的卡达斯，送回他们常住的地方，"
+      },
+      {
+        "en": "and pray to all space that you may never meet me in my thousand other forms.",
+        "zh": "并向茫茫太虚祈祷，愿你永不遇见我另外的一千种形貌。"
+      },
+      {
+        "en": "Farewell, Randolph Carter, and beware; for I am Nyarlathotep, the Crawling Chaos!",
+        "zh": "别了，伦道夫·卡特，当心；因为我是奈亚拉托提普，伏行之混沌！"
+      }
+    ]
+  },
+  {
+    "id": "sunset-city",
+    "owner": "sunset-city",
+    "source": "dream-quest",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "sunset-vision"
+    },
+    "lines": [
+      {
+        "en": "All golden and lovely it blazed in the sunset, with walls, temples, colonnades, and arched bridges of veined marble,",
+        "zh": "它在落日里燃烧，通体金黄，无比美丽：城墙、神庙、柱廊，还有纹理大理石砌成的拱桥，"
+      },
+      {
+        "en": "silver-basined fountains of prismatic spray in broad squares and perfumed gardens,",
+        "zh": "宽阔广场与芬芳花园里，银盆喷泉洒出虹彩水雾，"
+      },
+      {
+        "en": "and wide streets marching between delicate trees and blossom-laden urns and ivory statues in gleaming rows;",
+        "zh": "宽阔的街道在纤秀的树木、繁花满溢的石瓮和成列闪亮的象牙雕像之间伸展。"
+      }
+    ]
+  },
+  {
+    "id": "bronze-gate-valley",
+    "owner": "bronze-gate",
+    "source": "ex-oblivione",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 80,
+      "anchor": "golden-valley"
+    },
+    "lines": [
+      {
+        "en": "Many times I walked through that valley, and longer and longer would I pause in the spectral half-light",
+        "zh": "我多次走过那座山谷，在幽灵般的微光里停留得一次比一次久，"
+      },
+      {
+        "en": "where the giant trees squirmed and twisted grotesquely,",
+        "zh": "巨树在那里扭曲蜷绕，形状怪诞，"
+      },
+      {
+        "en": "and the grey ground stretched damply from trunk to trunk,",
+        "zh": "灰色的地面潮湿地从一棵树干铺向另一棵，"
+      },
+      {
+        "en": "sometimes disclosing the mould-stained stones of buried temples.",
+        "zh": "时而露出一角埋没的神庙，石头上霉迹斑斑。"
+      }
+    ]
+  },
+  {
+    "id": "ilek-vad-glass",
+    "owner": "ilek-vad",
+    "source": "silver-key",
+    "tone": "warm",
+    "trigger": {
+      "on": "seen",
+      "view": "glass-cliffs"
+    },
+    "lines": [
+      {
+        "en": "a new king reigns on the opal throne in Ilek-Vad, that fabulous town of turrets atop the hollow cliffs of glass",
+        "zh": "一位新王坐上了埃莱克-瓦达的蛋白石王座。那是一座塔楼林立的传奇之城，立在中空的玻璃悬崖之巅，"
+      },
+      {
+        "en": "overlooking the twilight sea wherein the bearded and finny Gnorri build their singular labyrinths,",
+        "zh": "俯瞰着暮色中的海；长须生鳍的格罗林人，就在那海里筑起他们奇特的迷宫。"
+      }
+    ]
+  },
+  {
+    "id": "xura-wind",
+    "owner": "xura",
+    "source": "white-ship",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 400,
+      "anchor": "flowering-shore"
+    },
+    "lines": [
+      {
+        "en": "a wind blowing from over the flowery meadows and leafy woods brought a scent at which I trembled.",
+        "zh": "一阵风从繁花的草地和茂密的树林上吹来，带来一股令我战栗的气味。"
+      },
+      {
+        "en": "The wind grew stronger, and the air was filled with the lethal, charnel odour of plague-stricken towns and uncovered cemeteries.",
+        "zh": "风越来越大，空气里满是瘟疫之城与敞开的坟场那种致命的尸臭。"
+      }
+    ]
+  },
+  {
+    "id": "stony-desert-campfires",
+    "owner": "stony-desert",
+    "source": "other-gods",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 400,
+      "anchor": "outcrop"
+    },
+    "lines": [
+      {
+        "en": "Barzai and Atal went out of Hatheg into the stony desert despite the prayers of peasants,",
+        "zh": "巴尔塞与阿塔尔不顾农人的祈求，走出哈提格，踏入砾石荒漠，"
+      },
+      {
+        "en": "and talked of earth’s gods by their campfires at night.",
+        "zh": "夜里围着营火，谈论大地的诸神。"
+      },
+      {
+        "en": "Many days they travelled, and from afar saw lofty Hatheg-Kla with his aureole of mournful mist.",
+        "zh": "他们走了许多天，远远望见巍峨的哈提格-科拉，山头笼着一圈哀伤的雾。"
+      }
+    ]
+  },
+  {
+    "id": "rock-desert-clopping",
+    "owner": "rock-desert",
+    "source": "dream-quest",
+    "tone": "dread",
+    "trigger": {
+      "on": "enter",
+      "radius": 400,
+      "anchor": "lost-paths"
+    },
+    "lines": [
+      {
+        "en": "Meanwhile the cliffs had been left behind, so that the oncoming night fell over a great waste of sand and spectral rocks wherein all paths were lost.",
+        "zh": "此时两侧的崖壁已落在身后，夜色降临在一片广漠的荒沙与幽灵般的岩石之上，一切道路都在其中消失。"
+      },
+      {
+        "en": "He could not see the hoofprints of his yak, but always from behind him there came that detestable clopping;",
+        "zh": "他看不见自己那头牦牛的蹄印，身后却始终传来那可憎的蹄声，"
+      },
+      {
+        "en": "mingled now and then with what he fancied were titanic flappings and whirrings.",
+        "zh": "其间不时夹杂着某种声响，他觉得那是巨翼的拍打与呼啸。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh"><head>
+<style>body{margin:0;overflow:hidden}#dream{display:none}body>canvas{display:block;width:100vw;height:100vh}</style>
+<script>
+// The render node iframe does not grant gamepad access.
+navigator.getGamepads=()=>[]
+window.addEventListener("pagehide",event=>event.stopImmediatePropagation())
+const frame=requestAnimationFrame.bind(window)
+window.requestAnimationFrame=f=>{if(!window.__READY__)return frame(f);window.requestAnimationFrame=frame;return 0}
+</script></head>
+<body><canvas></canvas><output hidden></output><div id="dream"></div><script type="module" src="/src/main.ts"></script><script type="module" src="./film.ts"></script></body></html>

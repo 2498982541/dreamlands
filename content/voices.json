@@ -1,0 +1,41 @@
+{
+ "dread": {
+  "blend": {
+   "bm_lewis": 0.6,
+   "am_onyx": 0.4
+  },
+  "speed": 0.76,
+  "pause": 0.9,
+  "pitch": 0.82,
+  "tremor": 0.16,
+  "rough": 0.22,
+  "under": 0.14,
+  "room": 0.16
+ },
+ "warm": {
+  "blend": {
+   "bm_lewis": 0.6,
+   "am_onyx": 0.4
+  },
+  "speed": 0.84,
+  "pause": 0.6,
+  "pitch": 0.92,
+  "tremor": 0.08,
+  "rough": 0.05,
+  "under": 0.0,
+  "room": 0.05
+ },
+ "herald": {
+  "blend": {
+   "bm_lewis": 0.6,
+   "am_onyx": 0.4
+  },
+  "speed": 0.8,
+  "pause": 0.7,
+  "pitch": 0.97,
+  "tremor": 0.0,
+  "rough": 0.0,
+  "under": 0.08,
+  "room": 0.3
+ }
+}
