@@ -15,7 +15,8 @@ async function play(page: Page, slot: Slot) {
   }
   await page.keyboard.down('w')
   await page.keyboard.down('Shift')
-  await dreamt(12)
+  // Longer, and the run ends over the first bend of the stair.
+  await dreamt(6)
   await page.keyboard.up('Shift')
   await page.keyboard.press('g')
   await page.keyboard.down('e')

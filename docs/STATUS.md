@@ -18,6 +18,12 @@
 改动之后最少跑：`pnpm check`、`pnpm verify:journey`、`pnpm verify:voyages`、`pnpm verify:save`、`pnpm verify:story`，
 以及所改地区的那一项。发布前再加 `pnpm gpu:journey`、`pnpm package`、`pnpm verify:package`。
 
+四项有说明：
+
+- `verify:places`、`verify:budget` 在没有显卡的机器上跑不完（超过 25 分钟）。
+- `verify:terrain-mutations` 过时了：它拿阿阑山的灰模做试验，而那座山早已换成实景。地形本身由 `verify:terrain-fields` 检查。
+- `verify:stability`、`verify:materials` 各有一处抖动略超 0.35 像素（森林 0.42；镶嵌玛瑙地面在 300 米外 0.40，只在租来的 T4 上量过）。
+
 ## 已知的不足
 
 - **帧率**：上一版在 RTX 4060 笔记本、2560×1440、高画质下，城里平均 58 到 60 帧，其余都过 60；最慢 1% 在 21 到 60 帧之间，

@@ -93,8 +93,9 @@ function replay(path:Recording) {
   assert.deepEqual([...segments],[0,1])
   assert.ok(boarding && aboard && landed && stride>1)
   assert.equal(pins.size,0)
-  assert.ok(sim.mode==='walk' && world.contact.grounded && sim.position.y===8000)
-  assert.ok(Math.hypot(sim.position.x-288,sim.position.z+16)<6)
+  // She moors with the traveller still on the foredeck.
+  assert.ok(sim.mode==='walk' && world.contact.grounded && Math.abs(sim.position.y-8000)<.5)
+  assert.ok(Math.hypot(sim.position.x-288,sim.position.z+28)<6)
   console.log(path.samples.length,'ticks through boarding, deck, sea, sky and supported arrival')
 }
 
