@@ -8,7 +8,7 @@ here="$(cd "$(dirname "$0")/.." && pwd)" home="$HOME/.config/dreamlands" port=${
 # A host without a desktop has no keyring; the token then lies in ~/.config/colab-cli.
 export PYTHON_KEYRING_BACKEND=keyring.backends.fail.Keyring
 mkdir -p "$home"
-[ -e "$home/tunnel.pid" ] && kill "$(cat "$home/tunnel.pid")" 2>/dev/null || true
+[ -e "$home/tunnel.pid" ] && kill -- "-$(cat "$home/tunnel.pid")" 2>/dev/null || true
 case "$1" in
   up) ;;
   down) colab stop -s dream; colab usage; exit ;;
@@ -29,8 +29,7 @@ tunnel() {
   done
 }
 export -f tunnel; export home port
-setsid nohup bash -c tunnel > "$home/tunnel.log" 2>&1 < /dev/null &
-echo $! > "$home/tunnel.pid"
+setsid nohup bash -c 'echo $$ > "$home/tunnel.pid"; tunnel' > "$home/tunnel.log" 2>&1 < /dev/null &
 sleep 8
 echo "!bash /content/node/start.sh colab $3" | colab exec -s dream --timeout 60 | tail -"$3"
 colab usage
